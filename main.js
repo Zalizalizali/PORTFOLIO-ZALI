@@ -161,4 +161,36 @@ document.addEventListener('DOMContentLoaded', () => {
 
   sections.forEach(s => sectionObserver.observe(s));
 
+  /* ── HERO SCROLL SCALE (subtle parallax) ── */
+  const heroSection = document.getElementById('hero');
+  const heroPhotoWrap = document.getElementById('heroPhotoWrap');
+  const heroBgName = document.getElementById('heroBgName');
+
+  if (heroSection && heroPhotoWrap) {
+    let ticking = false;
+
+    function updateHeroScale() {
+      const rect = heroSection.getBoundingClientRect();
+      const progress = Math.min(Math.max(-rect.top / rect.height, 0), 1);
+
+      const photoScale = 1 + progress * 0.30;
+      const nameScale = 1 - progress * 0.08;
+
+      heroPhotoWrap.style.transform = `translateX(-60%) scale(${photoScale})`;
+      if (heroBgName) {
+        heroBgName.style.transform = `translateX(-50%) scale(${nameScale})`;
+      }
+      ticking = false;
+    }
+
+    window.addEventListener('scroll', () => {
+      if (!ticking) {
+        requestAnimationFrame(updateHeroScale);
+        ticking = true;
+      }
+    }, { passive: true });
+
+    updateHeroScale();
+  }
+
 });

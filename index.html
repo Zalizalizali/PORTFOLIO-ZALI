@@ -1,5 +1,6 @@
 <!DOCTYPE html>
 <html lang="fr">
+
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
@@ -7,13 +8,16 @@
   <link rel="stylesheet" href="style.css" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400&family=Space+Mono:ital,wght@0,400;0,700;1,400&family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;1,9..40,300&display=swap" rel="stylesheet" />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400&family=Space+Mono:ital,wght@0,400;0,700;1,400&family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;1,9..40,300&display=swap"
+    rel="stylesheet" />
 </head>
+
 <body>
 
- 
 
-    <!-- ── NAV ── -->
+
+  <!-- ── NAV ── -->
   <nav class="nav" id="nav">
     <a href="#hero" class="nav-logo"><img src="images/zali.png" alt="logo" style="width: 34px;height: 34px;"></a>
     <button class="nav-toggle" id="navToggle" aria-label="Menu">
@@ -25,55 +29,46 @@
       <li><a href="#apropos" data-index="03">Profil</a></li>
       <li><a href="#contact" data-index="04">Me Contacter</a></li>
     </ul>
-    <a href="mailto:ratombozakaniainazali@gmail.com" class="nav-cta">Dispo pour alternance</a>
+  
   </nav>
 
   <!-- ── HERO ── -->
   <section class="hero" id="hero">
-    <div class="hero-bg-text" aria-hidden="true">ZALI</div>
+    <div id="particles-js" class="hero-particles" aria-hidden="true"></div>
 
-    <div class="hero-content">
-      <p class="hero-label mono">— Designer basé è Madagascar</p>
-      <h1 class="hero-title">
-        le design attire l'oeil<br/>
-        <em>l'expérience laisse une empreinte</em><br/>
-       je conçois les 2
-      </h1>
-      <p class="hero-sub">
-        Graphic Designer · Web Integrator · UX Writer<br/>
-        En quête d'une alternance pour <br><strong>Master CMW · Gustave Eiffel · 2026</strong>
-      </p>
-      <div class="hero-actions">
-        <a href="#projets" class="btn-primary">Voir mes projets</a>
-        <a href="#contact" class="btn-ghost">Me contacter</a>
+    <div class="hero-top">
+      <div class="hero-top-left">
+        <div class="hero-badge">
+          <div class="badge-dot"></div>
+          <span>Disponible sept. 2026</span>
+        </div>
+        <p class="hero-kicker mono">
+          Designer graphique &<br />
+          communication digitale<br />
+          basé à Madagascar
+        </p>
+      </div>
+
+      <div class="hero-top-right">
+        <p class="hero-intro">
+          Salut, je suis <strong>Zali</strong> — designer graphique &amp; digital
+          passionné par la création d'identités et d'expériences qui marquent
+          et qui convertissent.
+        </p>
+        <a href="#projets" class="hero-cta">
+          <span class="hero-cta-icon">→</span> Voir mes projets
+        </a>
       </div>
     </div>
 
-    <div class="hero-aside">
-      <div class="hero-badge">
-        <div class="badge-dot"></div>
-        <span>Disponible sept. 2026</span>
-      </div>
-      <div class="hero-stats">
-        <div class="stat">
-          <span class="stat-num">3+</span>
-          <span class="stat-label">Années d'XP</span>
-        </div>
-        <div class="stat">
-          <span class="stat-num">20+</span>
-          <span class="stat-label">Projets livrés</span>
-        </div>
-        <div class="stat">
-          <span class="stat-num">6</span>
-          <span class="stat-label">Outils maîtrisés</span>
-        </div>
-      </div>
+    <div class="hero-bg-name" id="heroBgName" aria-hidden="true">ZALI </div><br>
+    <div class="hero-bg-name2" id="heroBgName" aria-hidden="true">Ratombozakaniaina </div>
+
+    <div class="hero-photo-wrap" id="heroPhotoWrap">
+      <img src="images/HEHEHEHE2.png" alt="Zali Ratombozakaniaina" class="hero-photo" id="heroPhoto" />
     </div>
 
-    <div class="hero-scroll" aria-hidden="true">
-      <span class="mono">scroll</span>
-      <div class="scroll-line"></div>
-    </div>
+    
   </section>
 
   <!-- ── TICKER ── -->
@@ -106,22 +101,22 @@
       <div class="manifeste-left">
         <p class="section-label mono">01 — Manifeste</p>
         <h2 class="section-title">
-          Design sans<br/><em>compromis.</em>
+          Design sans<br /><em>compromis.</em>
         </h2>
       </div>
       <div class="manifeste-right">
         <p class="manifeste-intro" style="color: #c9a96e;">
-          Je ne crée pas des images. Je construis des <strong>langages</strong> — 
+          Je ne crée pas des images. Je construis des <strong>langages</strong> —
           ceux qui parlent avant même qu'on lise, qui retiennent avant même qu'on décide.
         </p>
         <p>
-          Depuis Fianarantsoa, Madagascar, j'ai appris que le design est une discipline 
-          du détail et de l'intention. Chaque pixel, chaque tournure de phrase, chaque 
+          Depuis Fianarantsoa, Madagascar, j'ai appris que le design est une discipline
+          du détail et de l'intention. Chaque pixel, chaque tournure de phrase, chaque
           couleur est une décision narrative.
         </p>
         <p>
-          Mon objectif : intégrer le Master <strong>Communication Multimédia Web</strong> 
-          à Gustave Eiffel pour affûter cette vision et co-construire des expériences 
+          Mon objectif : intégrer le Master <strong>Communication Multimédia Web</strong>
+          à Gustave Eiffel pour affûter cette vision et co-construire des expériences
           digitales à impact réel.
         </p>
 
@@ -164,6 +159,7 @@
     </div>
 
     <div class="projets-grid" id="projetsGrid">
+    <div id="particles-projets" class="section-particles" aria-hidden="true"></div>
       <!-- Projects are injected by projects.js -->
     </div>
 
@@ -182,10 +178,11 @@
 
   <!-- ── À PROPOS ── -->
   <section class="apropos" id="apropos">
+    <div id="particles-apropos" class="section-particles" aria-hidden="true"></div>
     <div class="apropos-grid">
       <div class="apropos-left">
         <p class="section-label mono">03 — Profil</p>
-        <h2 class="section-title">Derrière<br/><em>le créatif.</em></h2>
+        <h2 class="section-title">Derrière<br /><em>le créatif.</em></h2>
         <div class="apropos-photo-wrap">
           <div class="apropos-photo-placeholder"><img src="images/zalizali.png" alt="zali photo" srcset=""></div> <br>
           <div class="apropos-location mono">📍 Fianarantsoa, Madagascar</div>
@@ -197,13 +194,13 @@
             Je suis Zali — designer à l'intersection de l'image, du mot et du code.
           </p>
           <p>
-            Formé à l'EMIT Fianarantsoa (Licence ICM, en cours : Master Communication Multimédia), 
-            j'ai construit mon regard en travaillant pour des startups, des entreprises IT 
+            Formé à l'EMIT Fianarantsoa (Licence ICM, en cours : Master Communication Multimédia),
+            j'ai construit mon regard en travaillant pour des startups, des entreprises IT
             et des clients freelance à Madagascar et au-delà.
           </p>
           <p>
-            Ce qui me différencie : je pense <strong>systèmes</strong>, pas seulement visuels. 
-            Un logo est inutile sans une charte. Une interface est vide sans un parcours. 
+            Ce qui me différencie : je pense <strong>systèmes</strong>, pas seulement visuels.
+            Un logo est inutile sans une charte. Une interface est vide sans un parcours.
             Un post est creux sans une ligne éditoriale.
           </p>
         </div>
@@ -260,13 +257,41 @@
 
         <div class="skills-bars">
           <p class="section-label mono" style="margin-bottom:1.5rem">Compétences techniques</p>
-          <div class="skill-bar"><span class="skill-name">Figma</span><div class="bar"><div class="bar-fill" data-w="80"></div></div><span class="skill-pct mono">80%</span></div>
-          <div class="skill-bar"><span class="skill-name">Photoshop</span><div class="bar"><div class="bar-fill" data-w="80"></div></div><span class="skill-pct mono">80%</span></div>
-          <div class="skill-bar"><span class="skill-name">HTML / CSS</span><div class="bar"><div class="bar-fill" data-w="80"></div></div><span class="skill-pct mono">80%</span></div>
-          <div class="skill-bar"><span class="skill-name">Illustrator</span><div class="bar"><div class="bar-fill" data-w="70"></div></div><span class="skill-pct mono">70%</span></div>
-          <div class="skill-bar"><span class="skill-name">InDesign</span><div class="bar"><div class="bar-fill" data-w="60"></div></div><span class="skill-pct mono">60%</span></div>
-          <div class="skill-bar"><span class="skill-name">Blender</span><div class="bar"><div class="bar-fill" data-w="50"></div></div><span class="skill-pct mono">50%</span></div>
-          <div class="skill-bar"><span class="skill-name">Premiere Pro</span><div class="bar"><div class="bar-fill" data-w="50"></div></div><span class="skill-pct mono">50%</span></div>
+          <div class="skill-bar"><span class="skill-name">Figma</span>
+            <div class="bar">
+              <div class="bar-fill" data-w="80"></div>
+            </div><span class="skill-pct mono">80%</span>
+          </div>
+          <div class="skill-bar"><span class="skill-name">Photoshop</span>
+            <div class="bar">
+              <div class="bar-fill" data-w="80"></div>
+            </div><span class="skill-pct mono">80%</span>
+          </div>
+          <div class="skill-bar"><span class="skill-name">HTML / CSS</span>
+            <div class="bar">
+              <div class="bar-fill" data-w="80"></div>
+            </div><span class="skill-pct mono">80%</span>
+          </div>
+          <div class="skill-bar"><span class="skill-name">Illustrator</span>
+            <div class="bar">
+              <div class="bar-fill" data-w="70"></div>
+            </div><span class="skill-pct mono">70%</span>
+          </div>
+          <div class="skill-bar"><span class="skill-name">InDesign</span>
+            <div class="bar">
+              <div class="bar-fill" data-w="60"></div>
+            </div><span class="skill-pct mono">60%</span>
+          </div>
+          <div class="skill-bar"><span class="skill-name">Blender</span>
+            <div class="bar">
+              <div class="bar-fill" data-w="50"></div>
+            </div><span class="skill-pct mono">50%</span>
+          </div>
+          <div class="skill-bar"><span class="skill-name">Premiere Pro</span>
+            <div class="bar">
+              <div class="bar-fill" data-w="50"></div>
+            </div><span class="skill-pct mono">50%</span>
+          </div>
         </div>
       </div>
     </div>
@@ -274,13 +299,14 @@
 
   <!-- ── CONTACT ── -->
   <section class="contact" id="contact">
+    <div id="particles-contact" class="section-particles" aria-hidden="true"></div>
     <div class="contact-inner">
       <p class="section-label mono">04 — Contact</p>
       <h2 class="contact-title">
-        Parlons<br/><em>création.</em>
+        Parlons<br /><em>création.</em>
       </h2>
       <p class="contact-sub">
-        Je suis disponible pour une alternance <strong>Master CMW · Gustave Eiffel · Sept. 2026</strong>.<br/>
+        Je suis disponible pour une alternance <strong>Master CMW · Gustave Eiffel · Sept. 2026</strong>.<br />
         Mais aussi pour des missions freelance en design, UI/UX et content.
       </p>
       <div class="contact-links">
@@ -309,10 +335,11 @@
     <span>Fianarantsoa · Madagascar</span>
     <span class="mono">Il est temps de changer le jeu, ensemble.</span>
   </footer>
-</div>
-  <script src="app.js"></script>
+  </div>
   <script src="particles.js"></script>
+  <script src="app.js"></script>
   <script src="projects.js"></script>
   <script src="main.js"></script>
 </body>
+
 </html>

@@ -3,6 +3,12 @@
    Regroupés, sans redondance, avec détails riches
    ═══════════════════════════════════════════════ */
 
+const newLocal = `une de mes missions réalisées en Stage chez Spray_Info: refonte des supports de communication visuelle que Spray-Info ait deja,
+    conception de maquettes d'interfaces de leur page officielle sous Figma, et création d'une identité graphique percutante alignée sur les objectifs éditoriaux
+    de l'entreprise.ce projet m'a permi d'avoir mon diplome de licence professionnelle lors de ma soutenance de fin d'etude.
+    \n\n Le projet couvrait aussi bien le design des templates réseaux sociaux que les visuels print et les présentations internes.
+    \n\n le lien de la maquette sur figma:  
+    \n\n  voici donc des representations de l'aperçu de mon travail                           `;
 const PROJECTS = [
 
   /* ────── BRANDING ────── */
@@ -16,7 +22,7 @@ const PROJECTS = [
     conception du logo, charte graphique, supports print (flyers, affiches) et intégration dans une stratégie de communication digitale cohérente.
     \n\nLe challenge : créer une identité qui ancre la marque dans ses racines malgaches tout en projetant une image professionnelle et moderne. 
     Le résultat : un système visuel fort, déclinable sur tous les supports, avec une ligne éditoriale affûtée pour les réseaux sociaux.
-    \n\n Le lien de l'application et le code:
+    \n\n Le lien de l'application: https://zalizalizali.github.io/TANINKETSA/
     \n\n Le lien figma et le prototypage:   \n\n je vous invite à regarder les galerie du projet:`,
     tools: ["Illustrator", "Photoshop", "InDesign", "Canva"],
     type: "branding",
@@ -44,7 +50,15 @@ const PROJECTS = [
     year: "2025",
     title: "Spray_Info",
     shortDesc: "Identité visuelle et supports de communication pour une entreprise média.",
-    fullDesc: `Mission réalisée en alternance chez Spray_Info : refonte des supports de communication visuelle, conception de maquettes d'interfaces sous Figma, et création d'une identité graphique percutante alignée sur les objectifs éditoriaux de l'entreprise.\n\nLe projet couvrait aussi bien le design des templates réseaux sociaux que les visuels print et les présentations internes.`,
+    fullDesc: `une de mes missions réalisées en Stage chez Spray_Info: refonte des supports de communication visuelle que Spray-Info ait deja,
+   conception de maquettes dinterfaces de leur page officielle sous Figma, et créer une identité graphique percutante alignée sur les objectifs éditoriaux de cette entreprise.ce projet a permi de mavoir mon diplome de licence professionnelle lors de ma soutenance de fin de mon etude.
+    \n\nLe challenge : créer une identité qui ancre la marque dans ses racines malgaches tout en projetant une image professionnelle et moderne. 
+    Le résultat : un système visuel fort, déclinable sur tous les supports, avec une ligne éditoriale affûtée pour les réseaux sociaux.
+    Le projet couvrait aussi bien le design des templates réseaux sociaux que les visuels print et les présentations internes.
+    \n\n Le challenge : se démarquer des concurrents dans la conception d'une identité; avec les tendances qui cours à une vitesse remarquable, surtout avec les autres designers collègues de stage qui ont les mêmes projets que moi . 
+    \n\n Le résultat : l'effort paie, les développeurs sont heureux que je les lègues la tâche; en tout cas personnellement, il m'a apporté de la fierté.
+    \n \n le lien de la maquette sur figma:
+    \n\n  voici donc des aperçus de representations de mon travail:`, 
     tools: ["Figma", "Photoshop", "Illustrator"],
     type: "branding",
     size: "narrow",
@@ -71,7 +85,7 @@ const PROJECTS = [
     year: "2025",
     title: "SIASON",
     shortDesc: "Identité visuelle et supports de communication pour une entreprise média.",
-    fullDesc: `Mission réalisée en alternance chez Spray_Info : refonte des supports de communication visuelle, conception de maquettes d'interfaces sous Figma, et création d'une identité graphique percutante alignée sur les objectifs éditoriaux de l'entreprise.\n\nLe projet couvrait aussi bien le design des templates réseaux sociaux que les visuels print et les présentations internes.`,
+    fullDesc: `ce projet, marque mon examen de candidature pour une entreprise. il consiste à concevoir une site vitrine et une identité visuelle de SIASON, entreprise qui organisent des festivals pour un but locale; dans l'horizon/+++++++++++++++++++++++++++++++`,
     tools: ["Figma", "Photoshop", "Illustrator"],
     type: "branding",
     size: "narrow",
@@ -109,7 +123,7 @@ const PROJECTS = [
       "images/web/etp/etp (3).png",
       "images/web/etp/etp (1).png",
       "images/web/etp/etp (2).png",
-      
+
     ],
     details: [
       { label: "Type", value: "Web Design & Dev" },
