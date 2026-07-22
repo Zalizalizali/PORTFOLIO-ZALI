@@ -57,7 +57,7 @@ const PROJECTS = [
     Le projet couvrait aussi bien le design des templates réseaux sociaux que les visuels print et les présentations internes.
     \n\n Le challenge : se démarquer des concurrents dans la conception d'une identité; avec les tendances qui cours à une vitesse remarquable, surtout avec les autres designers collègues de stage qui ont les mêmes projets que moi . 
     \n\n Le résultat : l'effort paie, les développeurs sont heureux que je les lègues la tâche; en tout cas personnellement, il m'a apporté de la fierté.
-    \n \n le lien de la maquette sur figma:
+    \n \n le lien de la maquette sur figma: https://www.figma.com/proto/y0tOO1QDKkCLDQwyGjYct8/site-spray-info?node-id=1168-204&t=fJy3cDDgmON4p6ke-1&scaling=scale-down&content-scaling=fixed&page-id=128%3A143&starting-point-node-id=1168%3A204&show-proto-sidebar=1,
     \n\n  voici donc des aperçus de representations de mon travail:`, 
     tools: ["Figma", "Photoshop", "Illustrator"],
     type: "branding",
@@ -85,7 +85,9 @@ const PROJECTS = [
     year: "2025",
     title: "SIASON",
     shortDesc: "Identité visuelle et supports de communication pour une entreprise média.",
-    fullDesc: `ce projet, marque mon examen de candidature pour une entreprise. il consiste à concevoir une site vitrine et une identité visuelle de SIASON, entreprise qui organisent des festivals pour un but locale; dans l'horizon/+++++++++++++++++++++++++++++++`,
+    fullDesc: `ce projet, marque mon examen de candidature pour une entreprise. il consiste à concevoir une site vitrine et une identité visuelle de SIASON, entreprise qui organisent des festivals pour un but locale; dans l'horizon
+    \n \n le lien de la maquette sur figma:https://www.figma.com/proto/kzrhGkNvsjBChgKPim9MNh/POUR-SIASION?node-id=2-8&t=3bBh0k0M1AsAjeRT-0&scaling=min-zoom&content-scaling=fixed&page-id=0%3A1, 
+    \n\n  voici donc des aperçus de representations de mon travail:`,
     tools: ["Figma", "Photoshop", "Illustrator"],
     type: "branding",
     size: "narrow",
