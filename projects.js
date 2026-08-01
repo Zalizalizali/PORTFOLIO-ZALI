@@ -1,500 +1,318 @@
-/* ═══════════════════════════════════════════════
-   ZALI R. — PROJECTS DATA
-   Regroupés, sans redondance, avec détails riches
-   ═══════════════════════════════════════════════ */
+  let currentLang = localStorage.getItem('zali-lang') || 'fr';
 
-const newLocal = `une de mes missions réalisées en Stage chez Spray_Info: refonte des supports de communication visuelle que Spray-Info ait deja,
-    conception de maquettes d'interfaces de leur page officielle sous Figma, et création d'une identité graphique percutante alignée sur les objectifs éditoriaux
-    de l'entreprise.ce projet m'a permi d'avoir mon diplome de licence professionnelle lors de ma soutenance de fin d'etude.
-    \n\n Le projet couvrait aussi bien le design des templates réseaux sociaux que les visuels print et les présentations internes.
-    \n\n le lien de la maquette sur figma:  
-    \n\n  voici donc des representations de l'aperçu de mon travail                           `;
-const PROJECTS = [
+  // ===== PROJECTS DATA (categories -> projects -> full detail) =====
+  const projectsDB = {
+    taniketsa: {
+      cat: "webdesign", date: "Juillet 2025", dateEn: "July 2025",
+      image: "images/web/taninketsa hehe.png", gallery: ["images/web/TANINKETSA B.png", "images/web/TANINKETSA.png","images/web/TANINKETSA2.png"],
+      title: "Taniketsa", titleEn: "Taniketsa",
+      subtitle: "Application numérique — navigation intuitive", subtitleEn: "Digital app — intuitive navigation",
+      description: "Conception UX/UI complète d'une application numérique pensée pour rester simple à utiliser malgré un contenu dense. Le projet couvre le parcours utilisateur, le wireframing, puis un prototype haute fidélité sur Figma, testé et validé avec l'équipe avant la phase de développement.",
+      descriptionEn: "Complete UX/UI design for a digital app built to stay simple to use despite dense content. The project covers the user flow, wireframing, and a high-fidelity Figma prototype, tested and validated with the team before development.",
+      stats: [
+        { value: "1", label: "prototype haute-fidélité livré", labelEn: "high-fidelity prototype delivered" },
+        { value: "3 mois", value_en: "3 months", label: "de conception", labelEn: "of design work" },
+        { value: "100%", label: "validé par l'équipe", labelEn: "validated by the team" }
+      ],
+      problem: "L'application devait présenter un contenu dense et varié sans perdre l'utilisateur ni complexifier la navigation.",
+      problemEn: "The app needed to present dense, varied content without losing the user or overcomplicating navigation.",
+      solution: "Prototypage complet du parcours utilisateur sur Figma, tests d'arborescence et simplification des flux clés pour une navigation fluide.",
+      solutionEn: "Full user-flow prototyping in Figma, tree testing, and simplification of key flows for smooth navigation.",
+      tools: ["Figma", "Prototypage", "UX Research"], toolsEn: ["Figma", "Prototyping", "UX Research"]
+    },
+    sprayinfo: {
+      cat: "webdesign", date: "Juin 2025", dateEn: "June 2025",
+      image: "images/web/spray hehe.png ", gallery: ["images/web/spray_Info/si (2).png","images/web/spray_Info/si (3).png","images/web/spray_Info/si (4).png",],
+      title: "Spray_Info", titleEn: "Spray_Info",
+      subtitle: "Refonte de site vitrine", subtitleEn: "Showcase website redesign",
+      description: "Refonte complète du prototype du site vitrine de Spray_Info, sans interrompre l'activité commerciale en cours. Le projet couvre le wireframing, la maquette haute fidélité et l'accompagnement du développement.",
+      descriptionEn: "Complete redesign of Spray_Info's showcase site prototype, without interrupting ongoing business activity. The project covers wireframing, the high-fidelity mockup, and supporting the development phase.",
+      stats: [
+        { value: "1", label: "prototype haute-fidélité", labelEn: "high-fidelity prototype" },
+        { value: "2 mois", label: "de production", labelEn: "of production" },
+        { value: "100%", label: "repris en développement", labelEn: "carried into development" }
+      ],
+      problem: "Le site vitrine existant était vieillissant et ne reflétait plus l'activité réelle de l'entreprise, sans pouvoir être interrompu.",
+      problemEn: "The existing showcase site was outdated and no longer reflected the company's real activity, and couldn't be taken offline.",
+      solution: "Réalisation d'un prototype haute fidélité complet, présenté et itéré avec les retours du client avant transmission à l'équipe de développement.",
+      solutionEn: "Built a complete high-fidelity prototype, presented and refined with client feedback before handoff to the development team.",
+      tools: ["Figma", "HTML/CSS", "Refonte UI"], toolsEn: ["Figma", "HTML/CSS", "UI Redesign"]
+    },
+    akata: {
+      cat: "logofolio", date: "Juin 2024 – Fév. 2025", dateEn: "Jun. 2024 – Feb. 2025",
+      image: "images/logos/tantsah/TANTSAHA (3).png", gallery: ["images/logos/tantsah/TANTSAHA (5).png", "images/logos/tantsah/TANTSAHA (2).png", "images/logos/tantsah/TANTSAHA (4).png"],
+      title: "Tantsah", titleEn: "Tantsah",
+      subtitle: "Stratégie de marque & contenu", subtitleEn: "Brand & content strategy",
+      description: "Pilotage de la stratégie de communication digitale d'Akata Goavana sur trois réseaux à la fois, avec une ligne éditoriale bilingue cohérente et un calendrier de contenu structuré.",
+      descriptionEn: "Led Akata Goavana's digital communication strategy across three platforms at once, with a consistent bilingual editorial voice and a structured content calendar.",
+      stats: [
+        { value: "×65", label: "d'engagement en 1 an", labelEn: "engagement growth in 1 year" },
+        { value: "8 mois", label: "de mission", labelEn: "on the mission" },
+        { value: "3", label: "réseaux pilotés", labelEn: "platforms managed" }
+      ],
+      problem: "La marque avait une présence digitale quasi inexistante sur trois réseaux à la fois, sans ligne éditoriale cohérente.",
+      problemEn: "The brand had a near-nonexistent digital presence across three platforms at once, with no coherent editorial voice.",
+      solution: "Stratégie de contenu bilingue, calendrier éditorial structuré et création de visuels de campagne cohérents avec l'identité de marque.",
+      solutionEn: "Bilingual content strategy, structured editorial calendar, and campaign visuals aligned with the brand identity.",
+      tools: ["Photoshop", "Copywriting", "Calendrier éditorial"], toolsEn: ["Photoshop", "Copywriting", "Content calendar"]
+    },
+    logofolio2: { cat: "logofolio", date: "Juin 2024 – Fév. 2025", dateEn: "Jun. 2024 – Feb. 2025",
+      image: "images/logos/tantsah/TANTSAHA (3).png", gallery: ["images/1.jpg", "images/1.jpg", "images/1.jpg"],
+      title: "EMITAN", titleEn: "EMITAN",
+      subtitle: "Stratégie de marque & contenu", subtitleEn: "Brand & content strategy",
+      description: "Pilotage de la stratégie de communication digitale d'Akata Goavana sur trois réseaux à la fois, avec une ligne éditoriale bilingue cohérente et un calendrier de contenu structuré.",
+      descriptionEn: "Led Akata Goavana's digital communication strategy across three platforms at once, with a consistent bilingual editorial voice and a structured content calendar.",
+      stats: [
+        { value: "×65", label: "d'engagement en 1 an", labelEn: "engagement growth in 1 year" },
+        { value: "8 mois", label: "de mission", labelEn: "on the mission" },
+        { value: "3", label: "réseaux pilotés", labelEn: "platforms managed" }
+      ],
+      problem: "La marque avait une présence digitale quasi inexistante sur trois réseaux à la fois, sans ligne éditoriale cohérente.",
+      problemEn: "The brand had a near-nonexistent digital presence across three platforms at once, with no coherent editorial voice.",
+      solution: "Stratégie de contenu bilingue, calendrier éditorial structuré et création de visuels de campagne cohérents avec l'identité de marque.",
+      solutionEn: "Bilingual content strategy, structured editorial calendar, and campaign visuals aligned with the brand identity.",
+      tools: ["Photoshop", "Copywriting", "Calendrier éditorial"], toolsEn: ["Photoshop", "Copywriting", "Content calendar"]
+    },
+   flyers1: { cat: "flyers", date: "Juin 2024 – Fév. 2025", dateEn: "Jun. 2024 – Feb. 2025",
+      image: "images/graphic/flyers/flyer (4).jpg", gallery: ["images/graphic/flyers/flyer (1).jpg", "images/graphic/flyers/flyer (3).jpg","images/graphic/flyers/flyer (3).png", "images/graphic/flyers/flyer (4).jpg","images/graphic/flyers/flyer (5).jpg", "images/graphic/flyers/flyer (6).jpg" ],
+      title: "visuels", titleEn: "visuals",
+      subtitle: "Stratégie de marque & contenu", subtitleEn: "Brand & content strategy",
+      description: "Pilotage de la stratégie de communication digitale d'Akata Goavana sur trois réseaux à la fois, avec une ligne éditoriale bilingue cohérente et un calendrier de contenu structuré.",
+      descriptionEn: "Led Akata Goavana's digital communication strategy across three platforms at once, with a consistent bilingual editorial voice and a structured content calendar.",
+      stats: [
+        { value: "×65", label: "d'engagement en 1 an", labelEn: "engagement growth in 1 year" },
+        { value: "8 mois", label: "de mission", labelEn: "on the mission" },
+        { value: "3", label: "réseaux pilotés", labelEn: "platforms managed" }
+      ],
+      problem: "La marque avait une présence digitale quasi inexistante sur trois réseaux à la fois, sans ligne éditoriale cohérente.",
+      problemEn: "The brand had a near-nonexistent digital presence across three platforms at once, with no coherent editorial voice.",
+      solution: "Stratégie de contenu bilingue, calendrier éditorial structuré et création de visuels de campagne cohérents avec l'identité de marque.",
+      solutionEn: "Bilingual content strategy, structured editorial calendar, and campaign visuals aligned with the brand identity.",
+      tools: ["Photoshop", "Copywriting", "Calendrier éditorial"], toolsEn: ["Photoshop", "Copywriting", "Content calendar"]
+    },
+    flyers2: {cat: "flyers", date: "Juin 2024 – Fév. 2025", dateEn: "Jun. 2024 – Feb. 2025",
+      image: "images/1.jpg", gallery: ["images/1.jpg", "images/1.jpg", "images/1.jpg"],
+      title: "packaging", titleEn: "packaging",
+      subtitle: "Stratégie de marque & contenu", subtitleEn: "Brand & content strategy",
+      description: "Pilotage de la stratégie de communication digitale d'Akata Goavana sur trois réseaux à la fois, avec une ligne éditoriale bilingue cohérente et un calendrier de contenu structuré.",
+      descriptionEn: "Led Akata Goavana's digital communication strategy across three platforms at once, with a consistent bilingual editorial voice and a structured content calendar.",
+      stats: [
+        { value: "×65", label: "d'engagement en 1 an", labelEn: "engagement growth in 1 year" },
+        { value: "8 mois", label: "de mission", labelEn: "on the mission" },
+        { value: "3", label: "réseaux pilotés", labelEn: "platforms managed" }
+      ],
+      problem: "La marque avait une présence digitale quasi inexistante sur trois réseaux à la fois, sans ligne éditoriale cohérente.",
+      problemEn: "The brand had a near-nonexistent digital presence across three platforms at once, with no coherent editorial voice.",
+      solution: "Stratégie de contenu bilingue, calendrier éditorial structuré et création de visuels de campagne cohérents avec l'identité de marque.",
+      solutionEn: "Bilingual content strategy, structured editorial calendar, and campaign visuals aligned with the brand identity.",
+      tools: ["Photoshop", "Copywriting", "Calendrier éditorial"], toolsEn: ["Photoshop", "Copywriting", "Content calendar"] },
+    threed1: {cat: "3d", date: "Juin 2024 – Fév. 2025", dateEn: "Jun. 2024 – Feb. 2025",
+      image: "images/3D/total.png", gallery: ["images/1.jpg", "images/1.jpg", "images/1.jpg"],
+      title: "Akata Goavana", titleEn: "Akata Goavana",
+      subtitle: "Stratégie de marque & contenu", subtitleEn: "Brand & content strategy",
+      description: "Pilotage de la stratégie de communication digitale d'Akata Goavana sur trois réseaux à la fois, avec une ligne éditoriale bilingue cohérente et un calendrier de contenu structuré.",
+      descriptionEn: "Led Akata Goavana's digital communication strategy across three platforms at once, with a consistent bilingual editorial voice and a structured content calendar.",
+      stats: [
+        { value: "×65", label: "d'engagement en 1 an", labelEn: "engagement growth in 1 year" },
+        { value: "8 mois", label: "de mission", labelEn: "on the mission" },
+        { value: "3", label: "réseaux pilotés", labelEn: "platforms managed" }
+      ],
+      problem: "La marque avait une présence digitale quasi inexistante sur trois réseaux à la fois, sans ligne éditoriale cohérente.",
+      problemEn: "The brand had a near-nonexistent digital presence across three platforms at once, with no coherent editorial voice.",
+      solution: "Stratégie de contenu bilingue, calendrier éditorial structuré et création de visuels de campagne cohérents avec l'identité de marque.",
+      solutionEn: "Bilingual content strategy, structured editorial calendar, and campaign visuals aligned with the brand identity.",
+      tools: ["Photoshop", "Copywriting", "Calendrier éditorial"], toolsEn: ["Photoshop", "Copywriting", "Content calendar"] },
+    threed2: {cat: "3d", date: "Juin 2024 – Fév. 2025", dateEn: "Jun. 2024 – Feb. 2025",
+      image: "images/1.jpg", gallery: ["images/1.jpg", "images/1.jpg", "images/1.jpg"],
+      title: "Akata Goavana", titleEn: "Akata Goavana",
+      subtitle: "Stratégie de marque & contenu", subtitleEn: "Brand & content strategy",
+      description: "Pilotage de la stratégie de communication digitale d'Akata Goavana sur trois réseaux à la fois, avec une ligne éditoriale bilingue cohérente et un calendrier de contenu structuré.",
+      descriptionEn: "Led Akata Goavana's digital communication strategy across three platforms at once, with a consistent bilingual editorial voice and a structured content calendar.",
+      stats: [
+        { value: "×65", label: "d'engagement en 1 an", labelEn: "engagement growth in 1 year" },
+        { value: "8 mois", label: "de mission", labelEn: "on the mission" },
+        { value: "3", label: "réseaux pilotés", labelEn: "platforms managed" }
+      ],
+      problem: "La marque avait une présence digitale quasi inexistante sur trois réseaux à la fois, sans ligne éditoriale cohérente.",
+      problemEn: "The brand had a near-nonexistent digital presence across three platforms at once, with no coherent editorial voice.",
+      solution: "Stratégie de contenu bilingue, calendrier éditorial structuré et création de visuels de campagne cohérents avec l'identité de marque.",
+      solutionEn: "Bilingual content strategy, structured editorial calendar, and campaign visuals aligned with the brand identity.",
+      tools: ["Photoshop", "Copywriting", "Calendrier éditorial"], toolsEn: ["Photoshop", "Copywriting", "Content calendar"] }
+  };
+  const projectOrder = ["taniketsa","sprayinfo","akata","logofolio2","flyers1","flyers2","threed1","threed2"];
 
-  /* ────── BRANDING ────── */
-  {
-    id: "taninketsa-brand",
-    cat: "Branding · Communication",
-    year: "2025",
-    title: "Taninketsa",
-    shortDesc: "Identité visuelle complète, supports de communication et stratégie digitale pour une marque malgache engagée, accompagné d'un site web ptototypé et integré.",
-    fullDesc: `Taninketsa est un projet de branding global mené de bout en bout, developpé tout qu long de ,on stage chew Spray_Info : 
-    conception du logo, charte graphique, supports print (flyers, affiches) et intégration dans une stratégie de communication digitale cohérente.
-    \n\nLe challenge : créer une identité qui ancre la marque dans ses racines malgaches tout en projetant une image professionnelle et moderne. 
-    Le résultat : un système visuel fort, déclinable sur tous les supports, avec une ligne éditoriale affûtée pour les réseaux sociaux.
-    \n\n Le lien de l'application: https://zalizalizali.github.io/TANINKETSA/
-    \n\n Le lien figma et le prototypage:   \n\n je vous invite à regarder les galerie du projet:`,
-    tools: ["Illustrator", "Photoshop", "InDesign", "Canva"],
-    type: "branding",
-    size: "wide",
-    emoji: "🌿",
-    images: [
-      "images/web/TANINKETSA.png",
-      "images/web/TANINKETSA2.png",
-      "images/web/TANINKETSA3.png",
-      "images/web/TANINKETSA4.png",
-      "images/web/TANINKETSA B.png",
+  const categoriesDB = {
+    webdesign: {
+      image: "images/logos/tantsah/TANTSAHA (3).png",
+      label: "Web Design", labelEn: "Web Design",
+      tagline: "Sites, applications et prototypes interactifs.", taglineEn: "Websites, apps, and interactive prototypes.",
+      projects: ["taniketsa", "sprayinfo"]
+    },
+    logofolio: {
+      label: "Logofolio", labelEn: "Logofolio",
+      tagline: "Identités de marque et systèmes visuels.", taglineEn: "Brand identities and visual systems.",
+      projects: ["akata", "logofolio2"]
+    },
+    flyers: {
+      label: "Flyers", labelEn: "Flyers",
+      tagline: "Supports print et communication visuelle.", taglineEn: "Print materials and visual communication.",
+      projects: ["flyers1", "flyers2"]
+    },
+    "3d": {
+      label: "3D", labelEn: "3D",
+      tagline: "Modélisation et rendu avec Blender.", taglineEn: "Modeling and rendering with Blender.",
+      projects: ["threed1", "threed2"]
+    }
+  };
+  const categoryOrder = ["webdesign", "logofolio", "flyers", "3d"];
 
-    ],
-    details: [
-      { label: "Type", value: "Branding complet" },
-      { label: "Année", value: "2024" },
-      { label: "Durée", value: "3 mois" },
-      { label: "Livrables", value: "Logo, charte, flyers, social" },
-    ]
-  },
-
-  {
-    id: "spray-identity",
-    cat: "Branding",
-    year: "2025",
-    title: "Spray_Info",
-    shortDesc: "Identité visuelle et supports de communication pour une entreprise média.",
-    fullDesc: `une de mes missions réalisées en Stage chez Spray_Info: refonte des supports de communication visuelle que Spray-Info ait deja,
-   conception de maquettes dinterfaces de leur page officielle sous Figma, et créer une identité graphique percutante alignée sur les objectifs éditoriaux de cette entreprise.ce projet a permi de mavoir mon diplome de licence professionnelle lors de ma soutenance de fin de mon etude.
-    \n\nLe challenge : créer une identité qui ancre la marque dans ses racines malgaches tout en projetant une image professionnelle et moderne. 
-    Le résultat : un système visuel fort, déclinable sur tous les supports, avec une ligne éditoriale affûtée pour les réseaux sociaux.
-    Le projet couvrait aussi bien le design des templates réseaux sociaux que les visuels print et les présentations internes.
-    \n\n Le challenge : se démarquer des concurrents dans la conception d'une identité; avec les tendances qui cours à une vitesse remarquable, surtout avec les autres designers collègues de stage qui ont les mêmes projets que moi . 
-    \n\n Le résultat : l'effort paie, les développeurs sont heureux que je les lègues la tâche; en tout cas personnellement, il m'a apporté de la fierté.
-    \n \n le lien de la maquette sur figma: https://www.figma.com/proto/y0tOO1QDKkCLDQwyGjYct8/site-spray-info?node-id=1168-204&t=fJy3cDDgmON4p6ke-1&scaling=scale-down&content-scaling=fixed&page-id=128%3A143&starting-point-node-id=1168%3A204&show-proto-sidebar=1,
-    \n\n  voici donc des aperçus de representations de mon travail:`, 
-    tools: ["Figma", "Photoshop", "Illustrator"],
-    type: "branding",
-    size: "narrow",
-    emoji: "📰",
-    images: [
-      "images/web/spray_Info/si (1).png",
-      "images/web/spray_Info/si (2).png",
-      "images/web/spray_Info/si (3).png",
-      "images/web/spray_Info/si (4).png",
-      "images/web/spray_Info/si (5).png",
-      "images/web/spray_Info/si (6).png",
-
-    ],
-    details: [
-      { label: "Type", value: "Identité & UI" },
-      { label: "Année", value: "2025" },
-      { label: "Client", value: "Spray_Info" },
-      { label: "Rôle", value: "Web Designer" },
-    ]
-  },
-  {
-    id: "siason",
-    cat: "Branding",
-    year: "2025",
-    title: "SIASON",
-    shortDesc: "Identité visuelle et supports de communication pour une entreprise média.",
-    fullDesc: `ce projet, marque mon examen de candidature pour une entreprise. il consiste à concevoir une site vitrine et une identité visuelle de SIASON, entreprise qui organisent des festivals pour un but locale; dans l'horizon
-    \n \n le lien de la maquette sur figma:https://www.figma.com/proto/kzrhGkNvsjBChgKPim9MNh/POUR-SIASION?node-id=2-8&t=3bBh0k0M1AsAjeRT-0&scaling=min-zoom&content-scaling=fixed&page-id=0%3A1, 
-    \n\n  voici donc des aperçus de representations de mon travail:`,
-    tools: ["Figma", "Photoshop", "Illustrator"],
-    type: "branding",
-    size: "narrow",
-    emoji: "📰",
-    images: [
-      "images/web/moodboard.png",
-      "images/web/SIASON1.png",
-      "images/web/SIASON2.png",
-      "images/web/SIASON3.png",
-
-
-
-    ],
-    details: [
-      { label: "Type", value: "Identité & UI" },
-      { label: "Année", value: "2025" },
-      { label: "Client", value: "Spray_Info" },
-      { label: "Rôle", value: "Web Designer" },
-    ]
-  },
-
-  /* ────── WEB & UI ────── */
-  {
-    id: "web-vitrine",
-    cat: "Web Design · UI/UX",
-    year: "2024–2025",
-    title: "Sites Vitrines & Interfaces",
-    shortDesc: "Conception et intégration de sites vitrines sur-mesure — de la maquette Figma au HTML/CSS optimisé.",
-    fullDesc: `Un ensemble de projets web menés pour des clients variés : e-commerce, vitrines artisanales, pages de présentation. Chaque projet démarre par une phase de recherche UX, puis un wireframing basse fidélité avant d'aboutir à une maquette haute fidélité sous Figma.\n\nL'intégration est assurée en HTML/CSS avec une attention particulière à la performance (Core Web Vitals), l'accessibilité et la cohérence cross-device. Certains projets incluent une configuration WordPress personnalisée.`,
-    tools: ["Figma", "HTML/CSS", "JavaScript", "WordPress"],
-    type: "web",
-    size: "wide",
-    emoji: "🖥",
-    images: [
-      "images/web/etp/etp (3).png",
-      "images/web/etp/etp (1).png",
-      "images/web/etp/etp (2).png",
-
-    ],
-    details: [
-      { label: "Type", value: "Web Design & Dev" },
-      { label: "Années", value: "2024–2025" },
-      { label: "Stack", value: "Figma → HTML/CSS/JS" },
-      { label: "CMS", value: "WordPress" },
-    ]
-  },
-
-  {
-    id: "social-akata",
-    cat: "Community Management · UX Writing",
-    year: "2024–2025",
-    title: "AKATA GOAVANA — Stratégie Digitale",
-    shortDesc: "Direction éditoriale, gestion de communauté et optimisation SEO pour une entreprise IT malgache.",
-    fullDesc: `8 mois chez AKATA GOAVANA en tant que Social Media Manager : prise en charge complète de la présence digitale de cette entreprise IT.\n\nMission réalisée : définition de la ligne éditoriale, création des templates visuels, rédaction des contenus (UX Writing / Copywriting SEO), publication sur les plateformes clés, et analyse régulière des KPIs pour ajuster la stratégie. Résultat : croissance significative de l'engagement et de la notoriété en ligne.`,
-    tools: ["Canva", "Google Analytics", "Meta Business Suite", "CapCut"],
-    type: "flyer",
-    size: "half",
-    emoji: "📊",
-    images: [
-      "images/graphic/akata/akata3.jpg",
-      "images/graphic/akata/akata.jpg",
-      "images/graphic/akata/akata2.jpg",
-
-
-    ],
-    details: [
-      { label: "Type", value: "Social Media + SEO" },
-      { label: "Durée", value: "8 mois" },
-      { label: "Client", value: "AKATA GOAVANA" },
-      { label: "Rôle", value: "Social Media Manager" },
-    ]
-  },
-
-  /* ────── FLYERS ────── */
-  {
-    id: "flyers-events",
-    cat: "Flyers · Print Design",
-    year: "2023–2025",
-    title: "Flyers Événementiels & Promotionnels",
-    shortDesc: "Série de flyers créatifs pour événements, promotions et campagnes — maîtrise du langage de l'image percutante.",
-    fullDesc: `Collection de supports print et digitaux conçus pour des événements culturels, des promotions commerciales et des campagnes de sensibilisation. Chaque flyer est pensé comme une affiche — composition forte, typographie affûtée, couleurs intentionnelles.\n\nCes créations illustrent ma maîtrise du langage visuel rapide : capter l'attention en moins de 3 secondes, transmettre un message clair, donner envie d'agir.`,
-    tools: ["Photoshop", "Illustrator", "Canva", "InDesign"],
-    type: "flyer",
-    size: "half",
-    emoji: "🎨",
-    images: [
-      "images/graphic/flyers/flyers (1).jpg",
-      "images/graphic/flyers/flyers (2).jpg",
-      "images/graphic/flyers/flyers (3).jpg",
-      "images/graphic/flyers/flyers (4).jpg",
-      "images/graphic/flyers/flyers (1).png",
-      "images/graphic/flyers/flyers (2).png",
-      "images/graphic/flyers/flyers (3).png",
-
-    ],
-    details: [
-      { label: "Type", value: "Print & Digital" },
-      { label: "Années", value: "2023–2025" },
-      { label: "Volume", value: "30+ créations" },
-      { label: "Formats", value: "A4, Story, Post" },
-    ]
-  },
-
-  {
-    id: "editorial-indesign",
-    cat: "Flyers · Édition",
-    year: "2024",
-    title: "Éditions & Mises en Page",
-    shortDesc: "Portfolios, présentations d'identités visuelles et supports éditoriaux composés sous InDesign.",
-    fullDesc: `Réalisation de documents éditoriaux complexes : plaquettes de présentation, portfolios imprimables, dossiers de presse et charte graphique documentée. InDesign est ici utilisé à plein potentiel — grilles typographiques, styles de paragraphe, gestion des liens image.\n\nCes livrables sont autant des outils de communication que des objets graphiques à part entière.`,
-    tools: ["InDesign", "Illustrator", "Photoshop"],
-    type: "flyer",
-    size: "narrow",
-    emoji: "📖",
-    images: [
-      "images/1.jpg",
-      "images/2.jpg",
-      "images/3.jpg",
-    ],
-    details: [
-      { label: "Type", value: "Édition & Print" },
-      { label: "Année", value: "2024" },
-      { label: "Outil principal", value: "InDesign" },
-      { label: "Livrables", value: "PDF imprimables" },
-    ]
-  },
-
-  /* ────── 3D ────── */
-  {
-    id: "blender-3d",
-    cat: "3D · Motion",
-    year: "2024–2025",
-    title: "Explorations 3D — Blender",
-    shortDesc: "Modélisation, rendu et expérimentations visuelles en 3D — un terrain de jeu créatif en développement constant.",
-    fullDesc: `Intégré récemment à mon flux de travail, Blender est devenu un laboratoire créatif essentiel. Projets réalisés : visualisations de produits, environnements architecturaux low-poly, expérimentations de rendu Cycles, et premiers éléments de motion design 3D.\n\nCes explorations nourrissent directement ma pratique du design 2D : sens du volume, de la lumière, des matières. La 3D devient une couche narrative supplémentaire dans mes projets visuels.`,
-    tools: ["Blender", "Photoshop", "After Effects"],
-    type: "3d",
-    size: "narrow",
-    emoji: "⬡",
-    images: [
-      "images/3D/3D1.png",
-      "images/3D/3D2.png",
-      "images/3D/3D3.png",
-
-    ],
-    details: [
-      { label: "Type", value: "3D & Motion" },
-      { label: "Années", value: "2024–2025" },
-      { label: "Logiciel", value: "Blender" },
-      { label: "Niveau", value: "Intermédiaire" },
-    ]
-  },
-
-  {
-    id: "spray-identity",
-    cat: "Branding",
-    year: "2025",
-    title: "logos et identites visuelles ",
-    shortDesc: "Identité visuelle et supports de communication pour une entreprise média.",
-    fullDesc: `Mission réalisée en alternance chez Spray_Info : refonte des supports de communication visuelle, conception de maquettes d'interfaces sous Figma, et création d'une identité graphique percutante alignée sur les objectifs éditoriaux de l'entreprise.\n\nLe projet couvrait aussi bien le design des templates réseaux sociaux que les visuels print et les présentations internes.`,
-    tools: ["Figma", "Photoshop", "Illustrator"],
-    type: "branding",
-    size: "narrow",
-    emoji: "📰",
-    images: [
-      "images/logos/logos (2).png",
-      "images/logos/logos (1).png",
-      "images/logos/logos (3).png",
-      "images/logos/logos (4).png",
-      "images/logos/logos (1).jpg",
-      "images/logos/logos (2).jpg",
-      "images/logos/logos (1).svg",
-      "images/logos/CITOYENNETE.png",
-
-
-    ],
-    details: [
-      { label: "Type", value: "Identité & UI" },
-      { label: "Année", value: "2025" },
-      { label: "Client", value: "Spray_Info" },
-      { label: "Rôle", value: "Web Designer" },
-    ]
-  },
-
-];
-
-/* ═══════════════════════════════════
-   RENDER ENGINE
-   • images[] → tableau de strings "chemin/img.jpg"
-   • thumb    → première image de images[] si pas défini
-   • emoji    → fallback si aucune image
-═══════════════════════════════════ */
-
-/* ── Helpers ── */
-
-// Retourne le src de la thumbnail :
-// priorité → thumb explicite, sinon 1ère image du tableau, sinon null
-function getThumb(project) {
-  if (project.thumb) return project.thumb;
-  if (project.images && project.images.length > 0) return project.images[0];
-  return null;
-}
-
-// Génère le bloc thumbnail d'une carte
-function buildThumbHtml(project) {
-  const src = getThumb(project);
-  if (src) {
-    return `
-      <div class="project-thumb">
-        <img src="${src}" alt="${project.title}" loading="lazy" />
-      </div>`;
-  }
-  // Aucune image → placeholder visuel propre, sans emoji
-  return `
-    <div class="project-thumb">
-      <div class="project-thumb-placeholder project-thumb-placeholder--empty">
-        <span class="placeholder-label mono">${project.title}</span>
-      </div>
-    </div>`;
-}
-
-// Génère la galerie du modal à partir de images[] (strings)
-function buildGalleryHtml(project) {
-  const imgs = project.images || [];
-
-  if (imgs.length === 0) {
-    // Aucune image → placeholder propre sans emoji
-    return `
-      <div class="modal-gallery modal-gallery--empty">
-        <div class="modal-img-placeholder modal-img-placeholder--empty">
-          <span class="mono">${project.title}</span>
-          <span class="placeholder-hint mono">images à venir</span>
-        </div>
-      </div>`;
+  function placeholderMediaHTML(){
+    return `<div class="placeholder-mark"><svg viewBox="0 0 24 24" fill="none" stroke-width="1.6"><rect x="3" y="3" width="18" height="18" rx="2"/><circle cx="8.5" cy="8.5" r="1.5"/><path d="m21 15-5-5L5 21"/></svg><span>${currentLangText('Visuel à ajouter','Visual coming soon')}</span></div>`;
   }
 
-  if (imgs.length === 1) {
-    return `
-      <div class="modal-gallery modal-gallery--single">
-        <div class="modal-img">
-          <img src="${imgs[0]}" alt="${project.title}" loading="lazy" />
-        </div>
-      </div>`;
+  // Si "path" est renseigné (ex: "images/taniketsa.jpg"), affiche la vraie image.
+  // Sinon, affiche le placeholder "Visuel à ajouter".
+  function mediaHTML(path, altText){
+    if (path){
+      return `<img src="${path}" alt="${altText || ''}" style="width:100%;height:100%;object-fit:cover;">`;
+    }
+    return placeholderMediaHTML();
   }
 
-  // Plusieurs images → carousel avec miniatures
-  const mainId = `modal-main-${project.id}`;
-  return `
-    <div class="modal-gallery modal-gallery--carousel" data-project="${project.id}">
-      <div class="gallery-main" id="${mainId}">
-        <img src="${imgs[0]}" alt="${project.title} — image 1" loading="lazy" class="gallery-main-img" />
-        <button class="gallery-nav gallery-prev" aria-label="Précédent">‹</button>
-        <button class="gallery-nav gallery-next" aria-label="Suivant">›</button>
-        <span class="gallery-counter mono">
-          <span class="gallery-current">1</span> / ${imgs.length}
-        </span>
-      </div>
-      <div class="gallery-thumbs">
-        ${imgs.map((src, i) => `
-          <button class="gallery-thumb-btn ${i === 0 ? 'active' : ''}" data-index="${i}">
-            <img src="${src}" alt="${project.title} — aperçu ${i + 1}" loading="lazy" />
-          </button>`).join('')}
-      </div>
-    </div>`;
-}
+  function currentLangText(fr, en){ return currentLang === 'en' ? en : fr; }
 
-/* ── Card ── */
-function createCard(project) {
-  const card = document.createElement('article');
-  card.className = `project-card ${project.size} reveal`;
-  card.dataset.type = project.type;
-
-  const tagsHtml = project.tools.map(t => `<span>${t}</span>`).join('');
-  const hasImages = project.images && project.images.length > 0;
-
-  card.innerHTML = `
-    ${buildThumbHtml(project)}
-    <div class="project-meta">
-      <span class="project-cat">${project.cat}</span>
-      <span class="project-year mono">${project.year}</span>
-    </div>
-    <h3 class="project-title">${project.title}</h3>
-    <p class="project-desc">${project.shortDesc}</p>
-    <div class="project-tags">${tagsHtml}</div>
-    ${hasImages ? `<span class="project-img-count mono">${project.images.length} photo${project.images.length > 1 ? 's' : ''}</span>` : ''}
-    <div class="project-arrow">→</div>
-  `;
-
-  card.addEventListener('click', () => openModal(project));
-  return card;
-}
-
-/* ── Modal ── */
-function openModal(project) {
-  const overlay = document.getElementById('modalOverlay');
-  const inner = document.getElementById('modalInner');
-
-  const detailsHtml = project.details
-    .map(d => `
-      <div class="modal-detail-item">
-        <span class="modal-detail-label">${d.label}</span>
-        <span class="modal-detail-val">${d.value}</span>
-      </div>`).join('');
-
-  const tagsHtml = project.tools.map(t => `<span>${t}</span>`).join('');
-
-  inner.innerHTML = `
-    <p class="modal-cat">${project.cat}</p>
-    <h2 class="modal-title">${project.title}</h2>
-    <p class="modal-desc">${project.fullDesc.replace(/\n/g, '<br/>')}</p>
-
-    ${buildGalleryHtml(project)}
-
-    <div class="modal-details">${detailsHtml}</div>
-    <p class="section-label mono" style="margin-bottom:0.75rem">Outils utilisés</p>
-    <div class="modal-tags">${tagsHtml}</div>
-  `;
-
-  // Initialise le carousel si plusieurs images
-  const carousel = inner.querySelector('.modal-gallery--carousel');
-  if (carousel) initCarousel(carousel, project.images);
-
-  overlay.classList.add('open');
-  overlay.setAttribute('aria-hidden', 'false');
-  document.body.style.overflow = 'hidden';
-}
-
-/* ── Carousel logic ── */
-function initCarousel(carousel, imgs) {
-  let current = 0;
-  const mainImg = carousel.querySelector('.gallery-main-img');
-  const counter = carousel.querySelector('.gallery-current');
-  const thumbBtns = carousel.querySelectorAll('.gallery-thumb-btn');
-  const prevBtn = carousel.querySelector('.gallery-prev');
-  const nextBtn = carousel.querySelector('.gallery-next');
-
-  function goTo(index) {
-    current = (index + imgs.length) % imgs.length;
-    // Fondu
-    mainImg.style.opacity = '0';
-    setTimeout(() => {
-      mainImg.src = imgs[current];
-      mainImg.alt = `Image ${current + 1}`;
-      mainImg.style.opacity = '1';
-    }, 200);
-    if (counter) counter.textContent = current + 1;
-    thumbBtns.forEach((btn, i) => btn.classList.toggle('active', i === current));
-  }
-
-  prevBtn && prevBtn.addEventListener('click', () => goTo(current - 1));
-  nextBtn && nextBtn.addEventListener('click', () => goTo(current + 1));
-  thumbBtns.forEach((btn, i) => btn.addEventListener('click', () => goTo(i)));
-
-  // Swipe tactile
-  let startX = 0;
-  carousel.addEventListener('touchstart', e => { startX = e.touches[0].clientX; }, { passive: true });
-  carousel.addEventListener('touchend', e => {
-    const dx = e.changedTouches[0].clientX - startX;
-    if (Math.abs(dx) > 40) goTo(dx < 0 ? current + 1 : current - 1);
-  });
-}
-
-/* ── Close modal ── */
-function closeModal() {
-  const overlay = document.getElementById('modalOverlay');
-  overlay.classList.remove('open');
-  overlay.setAttribute('aria-hidden', 'true');
-  document.body.style.overflow = '';
-}
-
-/* ── Render grid ── */
-function renderProjects(filter = 'all') {
-  const grid = document.getElementById('projetsGrid');
-  grid.innerHTML = '';
-
-  const filtered = filter === 'all'
-    ? PROJECTS
-    : PROJECTS.filter(p => p.type === filter);
-
-  filtered.forEach((project, i) => {
-    const card = createCard(project);
-    card.style.transitionDelay = `${i * 0.07}s`;
-    grid.appendChild(card);
-  });
-
-  requestAnimationFrame(() => {
-    grid.querySelectorAll('.reveal').forEach(el => el.classList.add('visible'));
-  });
-}
-
-/* ── Init ── */
-document.addEventListener('DOMContentLoaded', () => {
-  renderProjects('all');
-
-  document.querySelectorAll('.filter-btn').forEach(btn => {
-    btn.addEventListener('click', () => {
-      document.querySelectorAll('.filter-btn').forEach(b => b.classList.remove('active'));
-      btn.classList.add('active');
-      renderProjects(btn.dataset.filter);
+  function attachCardEffects(root){
+    root.querySelectorAll('.tilt-card').forEach(card => {
+      card.addEventListener('mousemove', (e) => {
+        const r = card.getBoundingClientRect();
+        const x = (e.clientX - r.left) / r.width - 0.5;
+        const y = (e.clientY - r.top) / r.height - 0.5;
+        card.style.transform = `perspective(600px) rotateX(${-y * 6}deg) rotateY(${x * 6}deg) translateY(-4px) scale(1.02)`;
+      });
+      card.addEventListener('mouseleave', () => { card.style.transform = ''; });
     });
+  }
+
+  function renderCategories(){
+    const grid = document.getElementById('categoryGrid');
+    grid.innerHTML = categoryOrder.map(key => {
+      const c = categoriesDB[key];
+      const count = c.projects.length;
+      const coverKey = c.projects.find(pk => projectsDB[pk].image);
+      const coverImg = coverKey ? projectsDB[coverKey].image : null;
+      return `<div class="category-card tilt-card" data-cat-key="${key}">
+        <div class="cat-media">${mediaHTML(coverImg, currentLangText(c.label, c.labelEn))}</div>
+        <div class="cat-body">
+          <div>
+            <h3>${currentLangText(c.label, c.labelEn)}</h3>
+            <div class="cat-count">${count} ${currentLangText('projets','projects')}</div>
+          </div>
+          <span class="cat-arrow"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 17 17 7M7 7h10v10"/></svg></span>
+        </div>
+      </div>`;
+    }).join('');
+    grid.querySelectorAll('.category-card').forEach(card => {
+      card.addEventListener('click', () => showCategory(card.dataset.catKey));
+    });
+    attachCardEffects(grid);
+  }
+
+  function projectCardHTML(key){
+    const p = projectsDB[key];
+    if (p.placeholder){
+      return `<div class="project-card project-card-empty tilt-card">
+        <div class="project-media">
+          <span class="project-badge">${currentLangText(categoriesDB[p.cat].label, categoriesDB[p.cat].labelEn)}</span>
+          ${mediaHTML(p.image, 'Projet à ajouter')}
+        </div>
+        <div class="project-body">
+          <span class="project-date">${currentLangText('À venir','Coming soon')}</span>
+          <h3>${currentLangText('Projet à ajouter','Project to be added')}</h3>
+          <p>${currentLangText('Cette réalisation sera ajoutée prochainement.','This piece will be added soon.')}</p>
+        </div>
+      </div>`;
+    }
+    return `<div class="project-card tilt-card" data-proj-key="${key}">
+      <div class="project-media">
+        <span class="project-badge">${currentLangText(categoriesDB[p.cat].label, categoriesDB[p.cat].labelEn)}</span>
+        ${mediaHTML(p.image, currentLangText(p.title, p.titleEn))}
+        <span class="project-arrow-btn" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 17 17 7M7 7h10v10"/></svg></span>
+      </div>
+      <div class="project-body">
+        <span class="project-date">${currentLangText(p.date, p.dateEn)}</span>
+        <h3>${currentLangText(p.title, p.titleEn)}</h3>
+        <p>${currentLangText(p.subtitle, p.subtitleEn)}</p>
+      </div>
+    </div>`;
+  }
+
+  let currentCategoryKey = null;
+  function showCategory(catKey){
+    currentCategoryKey = catKey;
+    const c = categoriesDB[catKey];
+    document.getElementById('catDetailBadge').textContent = currentLangText(c.label, c.labelEn);
+    document.getElementById('catDetailTitle').textContent = currentLangText(c.label, c.labelEn);
+    document.getElementById('catDetailTagline').textContent = currentLangText(c.tagline, c.taglineEn);
+    const grid = document.getElementById('categoryProjectGrid');
+    grid.innerHTML = c.projects.map(projectCardHTML).join('');
+    grid.querySelectorAll('[data-proj-key]').forEach(card => {
+      card.addEventListener('click', () => showProject(card.dataset.projKey));
+    });
+    attachCardEffects(grid);
+    switchWorkView('viewCategoryDetail');
+  }
+
+  let currentProjectKey = null;
+  function showProject(key){
+    currentProjectKey = key;
+    const p = projectsDB[key];
+    const catLabel = currentLangText(categoriesDB[p.cat].label, categoriesDB[p.cat].labelEn);
+    document.getElementById('backToCategoryLabel').textContent = catLabel;
+    document.getElementById('pdDate').textContent = currentLangText(p.date, p.dateEn);
+    document.getElementById('pdCat').textContent = catLabel;
+    document.getElementById('pdTitle').textContent = currentLangText(p.title, p.titleEn);
+    document.getElementById('pdSubtitle').textContent = currentLangText(p.subtitle, p.subtitleEn);
+    document.getElementById('pdDescription').textContent = currentLangText(p.description, p.descriptionEn);
+    document.getElementById('pdProblem').textContent = currentLangText(p.problem, p.problemEn);
+    document.getElementById('pdSolution').textContent = currentLangText(p.solution, p.solutionEn);
+    document.getElementById('pdStatsWrap').innerHTML = `<h4 data-fr="Résultats obtenus" data-en="Results achieved">${currentLangText('Résultats obtenus','Results achieved')}</h4><div id="pdStats">` +
+      p.stats.map(s => `<div class="pd-stat-row"><span class="pd-stat-value">${s.value}</span><span class="pd-stat-label">${currentLangText(s.label, s.labelEn)}</span></div>`).join('') +
+      `</div>`;
+
+    // image hero + galerie (utilise p.image / p.gallery si renseignés, sinon placeholder)
+    document.getElementById('pdHero').innerHTML = mediaHTML(p.image, currentLangText(p.title, p.titleEn));
+    document.getElementById('pdGalleryMain').innerHTML = mediaHTML(p.gallery && p.gallery[0], currentLangText(p.title, p.titleEn));
+    document.getElementById('pdGalleryThumb1').innerHTML = mediaHTML(p.gallery && p.gallery[1], '');
+    document.getElementById('pdGalleryThumb2').innerHTML = mediaHTML(p.gallery && p.gallery[2], '');
+
+    const idx = projectOrder.indexOf(key);
+    const nextKey = projectOrder[(idx + 1) % projectOrder.length];
+    const nextP = projectsDB[nextKey];
+    document.getElementById('pdNextTitle').textContent = nextP.placeholder
+      ? currentLangText('Projet à ajouter','Project to be added')
+      : currentLangText(nextP.title, nextP.titleEn);
+    document.getElementById('pdNext').onclick = () => showProject(nextKey);
+
+    switchWorkView('viewProjectDetail');
+  }
+
+  function switchWorkView(viewId){
+    document.querySelectorAll('.work-view').forEach(v => v.classList.remove('active'));
+    document.getElementById(viewId).classList.add('active');
+    document.getElementById('work').scrollIntoView({ behavior: 'smooth', block: 'start' });
+  }
+
+  document.getElementById('backToCategories').addEventListener('click', () => switchWorkView('viewCategories'));
+  document.getElementById('backToCategory').addEventListener('click', () => {
+    if (currentCategoryKey) showCategory(currentCategoryKey);
+    else switchWorkView('viewCategories');
   });
 
-  document.getElementById('modalClose').addEventListener('click', closeModal);
-  document.getElementById('modalOverlay').addEventListener('click', e => {
-    if (e.target === e.currentTarget) closeModal();
-  });
-  document.addEventListener('keydown', e => {
-    if (e.key === 'Escape') closeModal();
-  });
-});
+  renderCategories();
+
+  function refreshCurrentWorkView(){
+    renderCategories();
+    if (currentProjectKey){ showProject(currentProjectKey); }
+    else if (currentCategoryKey){ showCategory(currentCategoryKey); }
+  }
+

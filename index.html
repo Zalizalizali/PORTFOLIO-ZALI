@@ -1,345 +1,468 @@
 <!DOCTYPE html>
 <html lang="fr">
-
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Zali Ratombozakaniaina - communication digitale et multimedia</title>
-  <link rel="stylesheet" href="style.css" />
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link
-    href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400&family=Space+Mono:ital,wght@0,400;0,700;1,400&family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;1,9..40,300&display=swap"
-    rel="stylesheet" />
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Zali Ratombozakaniaina — Design Strategist & Digital Product Designer</title>
+<meta name="description" content="Designer stratégique et expert en produits numériques basé à Fianarantsoa, Madagascar. Brand strategy, UI/UX design, communication stratégique.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@500;600;700;800&family=Inter:wght@400;500;600;700&family=Montserrat:wght@600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
 </head>
-
 <body>
 
 
 
-  <!-- ── NAV ── -->
-  <nav class="nav" id="nav">
-    <a href="#hero" class="nav-logo"><img src="images/zali.png" alt="logo" style="width: 34px;height: 34px;"></a>
-    <button class="nav-toggle" id="navToggle" aria-label="Menu">
-      <span></span><span></span>
-    </button>
-    <ul class="nav-links" id="navLinks">
-      <li><a href="#manifeste" data-index="01">Mes Services</a></li>
-      <li><a href="#projets" data-index="02">Projets</a></li>
-      <li><a href="#apropos" data-index="03">Profil</a></li>
-      <li><a href="#contact" data-index="04">Me Contacter</a></li>
-    </ul>
-  
-  </nav>
+<header class="nav">
+  <div class="nav-inner">
+    <a href="#top" class="logo">Zali<span>.</span></a>
+    <nav class="nav-links" id="navLinks">
+      <a href="#approach" data-fr="Ma Philosophie" data-en="My Philosophy">Ma Philosophie</a>
+      <a href="#work" data-fr="Mes Projets" data-en="My Work">Mes Projets</a>
+      <a href="#about" data-fr="À Propos" data-en="About">À Propos</a>
+      <a href="#contact" data-fr="Contact" data-en="Contact">Contact</a>
+      <a href="#contact" class="btn primary small" data-fr="Créons" data-en="Let's Create">Créons</a>
+    </nav>
+    <button class="burger" id="burger" aria-label="Menu"><span></span><span></span><span></span></button>
+  </div>
+</header>
 
-  <!-- ── HERO ── -->
-  <section class="hero" id="hero">
-    <div id="particles-js" class="hero-particles" aria-hidden="true"></div>
+<main id="top">
 
-    <div class="hero-top">
-      <div class="hero-top-left">
-        <div class="hero-badge">
-          <div class="badge-dot"></div>
-          <span>Disponible sept. 2026</span>
-        </div>
-        <p class="hero-kicker mono">
-          Designer graphique &<br />
-          communication digitale<br />
-          basé à Madagascar
-        </p>
-      </div>
-
-      <div class="hero-top-right">
-        <p class="hero-intro">
-          Salut, je suis <strong>Zali</strong> — designer graphique &amp; digital
-          passionné par la création d'identités et d'expériences qui marquent
-          et qui convertissent.
-        </p>
-        <a href="#projets" class="hero-cta">
-          <span class="hero-cta-icon">→</span> Voir mes projets
-        </a>
-      </div>
+  <!-- HERO -->
+  <section class="hero">
+    <div class="glow" style="width:480px;height:480px;top:10%;left:-140px;animation-duration:18s;animation-delay:0s;"></div>
+    <div class="cloud" aria-hidden="true">
+      <span style="top:8%;left:14%;font-size:8px;animation-delay:0s;">Figma</span>
+      <span class="cream" style="top:6%;left:52%;font-size:7px;animation-delay:1.4s;">Branding</span>
+      <span style="top:14%;right:10%;font-size:10px;animation-delay:2.8s;">UI/UX Design</span>
+      <span class="cream" style="top:24%;left:6%;font-size:7px;animation-delay:4.1s;">Photoshop</span>
+      <span style="top:30%;left:38%;font-size:7px;animation-delay:.7s;">WordPress</span>
+      <span style="top:20%;left:74%;font-size:8px;animation-delay:3.3s;">SEO</span>
+      <span class="cream" style="top:40%;left:16%;font-size:11px;animation-delay:1.9s;">Illustrator</span>
+      <span style="top:46%;right:8%;font-size:7px;animation-delay:5.2s;">Copywriting</span>
+      <span style="top:52%;left:44%;font-size:8px;animation-delay:2.2s;">Prototypage</span>
+      <span class="cream" style="top:58%;left:8%;font-size:7px;animation-delay:6s;">InDesign</span>
+      <span style="top:64%;right:20%;font-size:10px;animation-delay:0.3s;" data-fr="Stratégie de Marque" data-en="Brand Strategy">Stratégie de Marque</span>
+      <span style="top:70%;left:30%;font-size:7px;animation-delay:3.7s;">Blender</span>
+      <span class="cream" style="top:76%;left:60%;font-size:7px;animation-delay:4.8s;">Social Media</span>
+      <span style="top:82%;left:12%;font-size:8px;animation-delay:1.1s;">Premiere Pro</span>
+      <span style="top:88%;right:14%;font-size:7px;animation-delay:5.6s;" data-fr="Identité Visuelle" data-en="Visual Identity">Identité Visuelle</span>
+      <span class="cream" style="top:12%;left:34%;font-size:7px;animation-delay:2.5s;">Framer</span>
     </div>
 
-    <div class="hero-bg-name" id="heroBgName" aria-hidden="true">ZALI </div><br>
-    <div class="hero-bg-name2" id="heroBgName" aria-hidden="true">Ratombozakaniaina </div>
 
-    <div class="hero-photo-wrap" id="heroPhotoWrap">
-      <img src="images/HEHEHEHE2.png" alt="Zali Ratombozakaniaina" class="hero-photo" id="heroPhoto" />
+
+    <div class="wrap hero-inner">
+      <span class="eyebrow pill reveal in" data-fr="Disponible Septembre 2026 • Mobilité France" data-en="Available Sept. 2026 • Mobility: France">Disponible Septembre 2026 • Mobilité France</span>
+      <div class="hero-title reveal in">
+        <span class="ht-line" style="transform:rotate(-2deg);" data-fr="VOS IDÉES" data-en="YOUR IDEAS">VOS IDÉES</span>
+        <span class="ht-line" style="transform:rotate(1.4deg);" data-fr="MES OUTILS" data-en="MY TOOLS">MES OUTILS</span>
+        <span class="ht-line" style="transform:rotate(-1.4deg);" data-fr="NOS RÉSULTATS" data-en="OUR RESULTS">NOS RÉSULTATS</span>
+      </div>
+      <div class="role reveal in" data-fr="Designer Stratégique • Penseur Créatif • Exécutant" data-en="Strategic Designer • Creative Thinker • Executor">Designer Stratégique • Penseur Créatif • Exécutant</div>
+      <p class="lede reveal in" data-fr="Je ne vends pas des logiciels que je maîtrise. Je vends ce que je résous avec : des identités et des interfaces qui transforment une audience en clients. Stratégie avant esthétique." data-en="I'm not selling the software I know. I'm selling what I solve with it: identities and interfaces that turn an audience into clients. Strategy before aesthetics.">Je ne vends pas des logiciels que je maîtrise. Je vends ce que je résous avec : des identités et des interfaces qui transforment une audience en clients. Stratégie avant esthétique.</p>
+      <div class="hero-ctas reveal in">
+        <a href="#work" class="btn primary magnetic" data-fr="Voir mes projets →" data-en="See my work →">Voir mes projets →</a>
+        <a href="#contact" class="btn secondary magnetic" data-fr="Parlons création" data-en="Let's talk">Parlons création</a>
+      </div>
     </div>
-
-    
   </section>
 
-  <!-- ── TICKER ── -->
-  <div class="ticker" aria-hidden="true">
-    <div class="ticker-track">
-      <span>UX Writing</span><span class="sep">·</span>
-      <span>Figma</span><span class="sep">·</span>
-      <span>Branding</span><span class="sep">·</span>
-      <span>Web Design</span><span class="sep">·</span>
-      <span>Photoshop</span><span class="sep">·</span>
-      <span>Motion</span><span class="sep">·</span>
-      <span>3D Blender</span><span class="sep">·</span>
-      <span>Storytelling</span><span class="sep">·</span>
-      <span>InDesign</span><span class="sep">·</span>
-      <span>Community Mgmt</span><span class="sep">·</span>
-      <span>UX Writing</span><span class="sep">·</span>
-      <span>Figma</span><span class="sep">·</span>
-      <span>Branding</span><span class="sep">·</span>
-      <span>Web Design</span><span class="sep">·</span>
-      <span>Photoshop</span><span class="sep">·</span>
-      <span>Motion</span><span class="sep">·</span>
-      <span>3D Blender</span><span class="sep">·</span>
-      <span>Storytelling</span><span class="sep">·</span>
+  <!-- APPROACH -->
+  <section id="approach">
+    <div class="glow" style="width:420px;height:420px;top:5%;right:-120px;animation-duration:22s;animation-delay:3s;"></div>
+
+    <div class="wrap">
+      <div class="approach-top">
+        <span class="eyebrow num reveal" data-fr="01 — MA PHILOSOPHIE" data-en="01 — MY PHILOSOPHY">01 — MA PHILOSOPHIE</span>
+        <h2 class="reveal"><span data-fr="Ce n'est pas mon logiciel qui compte." data-en="It's not my software that counts.">Ce n'est pas mon logiciel qui compte.</span> <span class="accent" data-fr="C'est ce que je résous avec." data-en="It's what I solve with.">C'est ce que je résous avec.</span></h2>
+        <p class="reveal" data-fr="Je ne crée pas juste pour créer. Je construis des systèmes complets qui transforment votre audience en clients. Chaque pixel, chaque mot, chaque décision a un but." data-en="I don't create just to create. I build complete systems that turn your audience into clients. Every pixel, every word, every decision has a purpose.">Je ne crée pas juste pour créer. Je construis des systèmes complets qui transforment votre audience en clients. Chaque pixel, chaque mot, chaque décision a un but.</p>
+        <p class="reveal" data-fr="Que ce soit développer une identité de marque, concevoir une interface intuitive, ou rédiger du contenu persuasif, je privilégie la stratégie et l'exécution — pas la démonstration de compétences logicielles." data-en="Whether it's developing a brand identity, designing an intuitive interface, or writing persuasive content, I favor strategy and execution — not showing off software skills.">Que ce soit développer une identité de marque, concevoir une interface intuitive, ou rédiger du contenu persuasif, je privilégie la stratégie et l'exécution — pas la démonstration de compétences logicielles.</p>
+      </div>
+      <div class="approach-grid">
+        <div class="approach-card reveal-scale tilt-card">
+          <span class="num">01</span>
+          <h3 data-fr="Stratégie &amp; Identité de Marque" data-en="Strategy &amp; Brand Identity">Stratégie &amp; Identité de Marque</h3>
+          <p data-fr="Positionner votre marque pour qu'elle domine le marché. Je crée des identités visuelles cohérentes et mémorables qui parlent avant même qu'on lise." data-en="Positioning your brand to dominate the market. I create consistent, memorable visual identities that speak before anyone even reads.">Positionner votre marque pour qu'elle domine le marché. Je crée des identités visuelles cohérentes et mémorables qui parlent avant même qu'on lise.</p>
+          <div class="tag-row">
+            <span data-fr="Positionnement" data-en="Positioning">Positionnement</span>
+            <span data-fr="Systèmes Visuels" data-en="Visual Systems">Systèmes Visuels</span>
+            <span data-fr="Chartes Graphiques" data-en="Brand Guidelines">Chartes Graphiques</span>
+          </div>
+        </div>
+        <div class="approach-card reveal-scale tilt-card">
+          <span class="num">02</span>
+          <h3 data-fr="Design de Produits Numériques" data-en="Digital Product Design">Design de Produits Numériques</h3>
+          <p data-fr="Des interfaces qui convertissent. Je conçois des expériences web et mobile basées sur les données, pas sur des suppositions." data-en="Interfaces that convert. I design web and mobile experiences based on data, not assumptions.">Des interfaces qui convertissent. Je conçois des expériences web et mobile basées sur les données, pas sur des suppositions.</p>
+          <div class="tag-row"><span>UI/UX Design</span><span>Figma</span><span>HTML/CSS</span></div>
+        </div>
+        <div class="approach-card reveal-scale tilt-card">
+          <span class="num">03</span>
+          <h3 data-fr="Communication Stratégique" data-en="Strategic Communication">Communication Stratégique</h3>
+          <p data-fr="Des mots et des visuels qui persuadent. Chaque élément est pensé pour transformer l'audience en client loyal." data-en="Words and visuals that persuade. Every element is designed to turn an audience into a loyal client.">Des mots et des visuels qui persuadent. Chaque élément est pensé pour transformer l'audience en client loyal.</p>
+          <div class="tag-row">
+            <span data-fr="UX Writing" data-en="UX Writing">UX Writing</span>
+            <span>Copywriting</span>
+            <span data-fr="Stratégie Contenu" data-en="Content Strategy">Stratégie Contenu</span>
+          </div>
+        </div>
+      </div>
+      <div class="previously reveal">
+        <h5 data-fr="Précédemment chez" data-en="Previously at">Précédemment chez</h5>
+        <div class="prev-logos">
+          <div class="prev-logo">Spray_Info<span class="tip" data-fr="Web Designer & Strategist — 2025" data-en="Web Designer & Strategist — 2025">Web Designer & Strategist — 2025</span></div>
+          <div class="prev-logo">Akata Goavana<span class="tip" data-fr="Strategic Communications Lead — 2024" data-en="Strategic Communications Lead — 2024">Strategic Communications Lead — 2024</span></div>
+          <div class="prev-logo">EMIT<span class="tip" data-fr="Licence &amp; Master Communication" data-en="Bachelor's &amp; Master's in Communication">Licence &amp; Master Communication</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- WORK -->
+  <section id="work">
+    <div class="glow" style="width:440px;height:440px;top:40%;left:-130px;animation-duration:20s;animation-delay:6s;"></div>
+
+    <div class="wrap">
+      <div class="work-head">
+        <span class="eyebrow num reveal" data-fr="02 — MES RÉALISATIONS" data-en="02 — SELECTED WORK">02 — MES RÉALISATIONS</span>
+        <h2 class="reveal"><span data-fr="Des projets qui" data-en="Projects that">Des projets qui</span> <span class="accent" data-fr="génèrent des résultats" data-en="generate results">génèrent des résultats</span></h2>
+      </div>
+
+      <!-- VIEW 1 : CATEGORIES -->
+      <div class="work-view active" id="viewCategories">
+        <div class="category-grid" id="categoryGrid"></div>
+      </div>
+
+      <!-- VIEW 2 : CATEGORY DETAIL (2 projects) -->
+      <div class="work-view" id="viewCategoryDetail">
+        <button class="back-btn" id="backToCategories">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M19 12H5M12 19l-7-7 7-7"/></svg>
+          <span data-fr="Toutes les catégories" data-en="All categories">Toutes les catégories</span>
+        </button>
+        <div class="category-detail-head">
+          <span class="project-badge" id="catDetailBadge" style="position:static;display:inline-flex;"></span>
+          <h3 id="catDetailTitle"></h3>
+          <p id="catDetailTagline"></p>
+        </div>
+        <div class="project-grid" id="categoryProjectGrid"></div>
+      </div>
+
+      <!-- VIEW 3 : PROJECT DETAIL -->
+      <div class="work-view" id="viewProjectDetail">
+        <button class="back-btn" id="backToCategory">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M19 12H5M12 19l-7-7 7-7"/></svg>
+          <span id="backToCategoryLabel"></span>
+        </button>
+
+        <div class="pd-meta">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" width="14" height="14"><rect x="3" y="4" width="18" height="18" rx="2"/><path d="M16 2v4M8 2v4M3 10h18"/></svg>
+          <span id="pdDate"></span>
+          <span aria-hidden="true">·</span>
+          <span id="pdCat"></span>
+        </div>
+        <h2 class="pd-title" id="pdTitle"></h2>
+        <p class="pd-subtitle" id="pdSubtitle"></p>
+
+        <div class="pd-hero" id="pdHero">
+          <div class="placeholder-mark"><svg viewBox="0 0 24 24" fill="none" stroke-width="1.4"><rect x="3" y="3" width="18" height="18" rx="2"/><circle cx="8.5" cy="8.5" r="1.5"/><path d="m21 15-5-5L5 21"/></svg><span data-fr="Visuel à ajouter" data-en="Visual coming soon">Visuel à ajouter</span></div>
+        </div>
+
+        <div class="pd-section">
+          <h4 data-fr="Le projet" data-en="The project">Le projet</h4>
+          <p id="pdDescription"></p>
+        </div>
+
+        <div class="pd-stats" id="pdStatsWrap">
+          <h4 data-fr="Résultats obtenus" data-en="Results achieved">Résultats obtenus</h4>
+          <div id="pdStats"></div>
+        </div>
+
+        <div class="pd-cols">
+          <div class="pd-col problem">
+            <div class="pd-col-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="4"/><circle cx="12" cy="12" r="0.7" fill="currentColor"/></svg></div>
+            <h4 data-fr="Problème identifié" data-en="Problem identified">Problème identifié</h4>
+            <p id="pdProblem"></p>
+          </div>
+          <div class="pd-col solution">
+            <div class="pd-col-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M9 18h6M10 22h4M12 2a6 6 0 0 0-4 10.5c.6.5 1 1.2 1 2.5h6c0-1.3.4-2 1-2.5A6 6 0 0 0 12 2z"/></svg></div>
+            <h4 data-fr="Solution apportée" data-en="Solution provided">Solution apportée</h4>
+            <p id="pdSolution"></p>
+          </div>
+        </div>
+
+        <div class="pd-gallery-label">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" width="16" height="16"><path d="M3 17l6-6 4 4 8-8M14 3h7v7"/></svg>
+          <span data-fr="Galerie" data-en="Gallery">Galerie</span>
+        </div>
+        <div class="pd-gallery">
+          <div class="pd-gallery-main placeholder-mark" id="pdGalleryMain"><svg viewBox="0 0 24 24" fill="none" stroke-width="1.4"><rect x="3" y="3" width="18" height="18" rx="2"/><circle cx="8.5" cy="8.5" r="1.5"/><path d="m21 15-5-5L5 21"/></svg><span data-fr="Visuel à ajouter" data-en="Visual coming soon">Visuel à ajouter</span></div>
+          <div class="pd-gallery-side">
+            <div class="pd-gallery-thumb placeholder-mark" id="pdGalleryThumb1"><svg viewBox="0 0 24 24" fill="none" stroke-width="1.4"><rect x="3" y="3" width="18" height="18" rx="2"/><circle cx="8.5" cy="8.5" r="1.5"/><path d="m21 15-5-5L5 21"/></svg></div>
+            <div class="pd-gallery-thumb placeholder-mark" id="pdGalleryThumb2"><svg viewBox="0 0 24 24" fill="none" stroke-width="1.4"><rect x="3" y="3" width="18" height="18" rx="2"/><circle cx="8.5" cy="8.5" r="1.5"/><path d="m21 15-5-5L5 21"/></svg></div>
+          </div>
+        </div>
+
+        <div class="pd-next" id="pdNext">
+          <div>
+            <span class="pd-next-label" data-fr="Projet suivant" data-en="Next project">Projet suivant</span>
+            <div class="pd-next-title" id="pdNextTitle"></div>
+          </div>
+          <span class="pd-next-arrow"><svg viewBox="0 0 24 24" fill="none" stroke="#141210" stroke-width="2"><path d="M7 17 17 7M7 7h10v10"/></svg></span>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section id="about">
+    <div class="glow" style="width:400px;height:400px;top:15%;right:-110px;animation-duration:24s;animation-delay:9s;"></div>
+
+    <div class="wrap">
+      <div class="about-top">
+        <span class="eyebrow num reveal" data-fr="03 — QUI SUIS-JE" data-en="03 — WHO I AM">03 — QUI SUIS-JE</span>
+        <h2 class="reveal"><span data-fr="Stratégie +" data-en="Strategy +">Stratégie +</span> <span class="accent" data-fr="Exécution = Résultats" data-en="Execution = Results">Exécution = Résultats</span></h2>
+      </div>
+      <div class="about-layout">
+        <div class="about-photo-wrap reveal" id="aboutPhotoWrap">
+          <img class="photo-real" src="images/zali-portrait.jpg" alt="Zali Ratombozakaniaina">
+          <img class="photo-effect-img" src="images/zali-portrait.jpg" alt="" aria-hidden="true">
+          <div class="photo-dots" aria-hidden="true"></div>
+          <span class="mobility-pill" data-fr="🇫🇷 Mobilité France" data-en="🇫🇷 Mobility: France">🇫🇷 Mobilité France</span>
+        </div>
+        <div class="about-bio reveal">
+          <p data-fr="Je suis Zali — designer stratégique basé à Madagascar, formé à l'EMIT. Je crée des identités de marque et des produits numériques pour des fondateurs et des équipes ambitieuses." data-en="I'm Zali — a strategic designer based in Madagascar, trained at EMIT. I build brand identities and digital products for ambitious founders and teams.">Je suis Zali — designer stratégique basé à Madagascar, formé à l'EMIT. Je crée des identités de marque et des produits numériques pour des fondateurs et des équipes ambitieuses.</p>
+          <p data-fr="Depuis 2024, j'ai accompagné des startups, des entreprises IT et des organisations mature. Ma spécialité : transformer des stratégies en expériences visuelles qui convertissent." data-en="Since 2024, I've worked with startups, IT companies, and established organizations. My specialty: turning strategy into visual experiences that convert.">Depuis 2024, j'ai accompagné des startups, des entreprises IT et des organisations mature. Ma spécialité : transformer des stratégies en expériences visuelles qui convertissent.</p>
+          <p data-fr="Ce qui me distingue : je pense stratégie d'abord. Pour moi, le design sans stratégie c'est juste de la décoration. Je crée des systèmes complets qui génèrent des résultats, pas juste de beaux écrans." data-en="What sets me apart: I think strategy first. To me, design without strategy is just decoration. I build complete systems that generate results, not just pretty screens.">Ce qui me distingue : je pense stratégie d'abord. Pour moi, le design sans stratégie c'est juste de la décoration. Je crée des systèmes complets qui génèrent des résultats, pas juste de beaux écrans.</p>
+        </div>
+        <div class="exp-formation">
+          <div>
+            <h4 class="reveal" data-fr="Expériences" data-en="Experience">Expériences</h4>
+            <div class="exp-item reveal-left">
+              <div class="exp-date" data-fr="Juin – Oct 2025" data-en="Jun – Oct 2025">Juin – Oct 2025</div>
+              <h5>Spray_Info</h5>
+              <div class="exp-role" data-fr="Web Designer &amp; Strategist" data-en="Web Designer &amp; Strategist">Web Designer &amp; Strategist</div>
+              <p data-fr="Stratégie UI/UX, systèmes d'identité de marque, optimisation des interfaces web pour la conversion et l'engagement." data-en="UI/UX strategy, brand identity systems, optimizing web interfaces for conversion and engagement.">Stratégie UI/UX, systèmes d'identité de marque, optimisation des interfaces web pour la conversion et l'engagement.</p>
+            </div>
+            <div class="exp-item reveal-right">
+              <div class="exp-date" data-fr="Juin 2024 – Fév 2025" data-en="Jun 2024 – Feb 2025">Juin 2024 – Fév 2025</div>
+              <h5>Akata Goavana</h5>
+              <div class="exp-role" data-fr="Strategic Communications Lead" data-en="Strategic Communications Lead">Strategic Communications Lead</div>
+              <p data-fr="Positionnement de marque et identité visuelle, pilotage de la stratégie digitale, amélioration des KPI via un copywriting orienté données." data-en="Brand positioning and visual identity, digital strategy leadership, improving KPIs through data-driven copywriting.">Positionnement de marque et identité visuelle, pilotage de la stratégie digitale, amélioration des KPI via un copywriting orienté données.</p>
+            </div>
+            <div class="exp-item reveal-left">
+              <div class="exp-date" data-fr="Juin – Sept 2024" data-en="Jun – Sep 2024">Juin – Sept 2024</div>
+              <h5>Freelance</h5>
+              <div class="exp-role" data-fr="Design Strategist" data-en="Design Strategist">Design Strategist</div>
+              <p data-fr="Conseil en stratégie de marque et systèmes visuels pour jeunes structures et marques établies." data-en="Brand strategy and visual systems consulting for young structures and established brands.">Conseil en stratégie de marque et systèmes visuels pour jeunes structures et marques établies.</p>
+            </div>
+          </div>
+          <div>
+            <h4 class="reveal" data-fr="Formation" data-en="Education">Formation</h4>
+            <div class="exp-item reveal-right">
+              <div class="exp-date" data-fr="2025 – En cours" data-en="2025 – Ongoing">2025 – En cours</div>
+              <h5>EMIT</h5>
+              <div class="exp-role" data-fr="Master Communication Multimédia" data-en="Master's in Multimedia Communication">Master Communication Multimédia</div>
+              <p data-fr="Stratégie digitale, production audiovisuelle, web design et communication — systèmes de communication intégrés." data-en="Digital strategy, audiovisual production, web design and communication — integrated communication systems.">Stratégie digitale, production audiovisuelle, web design et communication — systèmes de communication intégrés.</p>
+            </div>
+            <div class="exp-item reveal-left">
+              <div class="exp-date">2022 – 2025</div>
+              <h5>EMIT</h5>
+              <div class="exp-role" data-fr="Licence ICM (Digital &amp; Communication)" data-en="Bachelor's in ICM (Digital &amp; Communication)">Licence ICM (Digital &amp; Communication)</div>
+              <p data-fr="Bases en production audiovisuelle, développement frontend, communication corporate et digitale." data-en="Foundations in audiovisual production, frontend development, corporate and digital communication.">Bases en production audiovisuelle, développement frontend, communication corporate et digitale.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SKILLS -->
+  <section class="skills" id="skills-section">
+    <div class="glow" style="width:460px;height:460px;top:20%;left:-140px;animation-duration:19s;animation-delay:12s;"></div>
+
+    <div class="wrap" style="max-width:720px;">
+      <div class="approach-top" style="margin-bottom:8px;">
+        <span class="eyebrow num reveal" data-fr="Compétences &amp; Outils" data-en="Skills &amp; Tools">Compétences &amp; Outils</span>
+        <h2 class="reveal"><span data-fr="Une boîte à outils" data-en="A toolbox">Une boîte à outils</span> <span class="accent" data-fr="au service de la stratégie." data-en="in service of strategy.">au service de la stratégie.</span></h2>
+      </div>
+      <p class="sub reveal" data-fr="Clique sur un outil pour voir le détail." data-en="Click a tool to see the details.">Clique sur un outil pour voir le détail.</p>
+
+      <div class="orbit-wrap reveal-scale" id="orbitWrap">
+        <div class="orbit-path"></div>
+        <div class="orbit-ring" id="orbitRing">
+        <div class="orbit-item" style="--angle:0deg">
+          <div class="orbit-pos">
+            <div class="orbit-static">
+              <div class="orbit-counter">
+                <div class="skill-badge active" data-skill="figma" style="background:#A259FF;" tabindex="0" role="button" aria-label="Figma">Fi</div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="orbit-item" style="--angle:36deg">
+          <div class="orbit-pos">
+            <div class="orbit-static">
+              <div class="orbit-counter">
+                <div class="skill-badge" data-skill="photoshop" style="background:#31A8FF;" tabindex="0" role="button" aria-label="Photoshop">Ps</div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="orbit-item" style="--angle:72deg">
+          <div class="orbit-pos">
+            <div class="orbit-static">
+              <div class="orbit-counter">
+                <div class="skill-badge" data-skill="html" style="background:#2965F1;" tabindex="0" role="button" aria-label="HTML / CSS">&lt;/&gt;</div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="orbit-item" style="--angle:108deg">
+          <div class="orbit-pos">
+            <div class="orbit-static">
+              <div class="orbit-counter">
+                <div class="skill-badge" data-skill="illustrator" style="background:#FF9A00;" tabindex="0" role="button" aria-label="Illustrator">Ai</div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="orbit-item" style="--angle:144deg">
+          <div class="orbit-pos">
+            <div class="orbit-static">
+              <div class="orbit-counter">
+                <div class="skill-badge" data-skill="indesign" style="background:#FF3366;" tabindex="0" role="button" aria-label="InDesign">Id</div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="orbit-item" style="--angle:180deg">
+          <div class="orbit-pos">
+            <div class="orbit-static">
+              <div class="orbit-counter">
+                <div class="skill-badge" data-skill="comm" style="background:#2FA98C;" tabindex="0" role="button" aria-label="Communication Digitale">Cd</div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="orbit-item" style="--angle:216deg">
+          <div class="orbit-pos">
+            <div class="orbit-static">
+              <div class="orbit-counter">
+                <div class="skill-badge" data-skill="copywriting" style="background:#D6556B;" tabindex="0" role="button" aria-label="Copywriting">Cw</div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="orbit-item" style="--angle:252deg">
+          <div class="orbit-pos">
+            <div class="orbit-static">
+              <div class="orbit-counter">
+                <div class="skill-badge" data-skill="wordpress" style="background:#21759B;" tabindex="0" role="button" aria-label="WordPress">Wp</div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="orbit-item" style="--angle:288deg">
+          <div class="orbit-pos">
+            <div class="orbit-static">
+              <div class="orbit-counter">
+                <div class="skill-badge" data-skill="blender" style="background:#F5792A;" tabindex="0" role="button" aria-label="Blender">Bl</div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="orbit-item" style="--angle:324deg">
+          <div class="orbit-pos">
+            <div class="orbit-static">
+              <div class="orbit-counter">
+                <div class="skill-badge" data-skill="premiere" style="background:#9999FF;" tabindex="0" role="button" aria-label="Premiere Pro">Pr</div>
+              </div>
+            </div>
+          </div>
+        </div>
+        </div>
+        <div class="orbit-center" id="orbitCenter">
+          <div class="orbit-center-glow" id="orbitGlow" style="background:#A259FF;"></div>
+          <div class="orbit-center-icon" id="centerIcon" style="background:#A259FF;">Fi</div>
+          <h4 id="centerName">Figma</h4>
+          <p id="centerDesc">Prototypage d'interfaces, design systems et collaboration en temps réel.</p>
+          <div class="level" id="centerLevel">80% — Maîtrise</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section id="contact" class="contact">
+    <div class="glow" style="width:480px;height:480px;top:10%;right:-130px;animation-duration:21s;animation-delay:15s;"></div>
+    <div class="wrap">
+      <div class="contact-top">
+        <span class="eyebrow num reveal" data-fr="04 — PARLONS CRÉATION" data-en="04 — LET'S CREATE">04 — PARLONS CRÉATION</span>
+        <h2 class="reveal"><span data-fr="Transformons votre" data-en="Let's turn your">Transformons votre</span> <span class="accent" data-fr="vision en réalité." data-en="vision into reality.">vision en réalité.</span></h2>
+        <p class="reveal" data-fr="Disponible pour une alternance Master (Sept 2026), mobile sur toute la France. Je travaille en priorité sur les projets de brand strategy, design digital et communication stratégique pour des fondateurs ambitieux." data-en="Available for a Master's work-study program (Sept 2026), mobile across France. I prioritize brand strategy, digital design, and strategic communication projects for ambitious founders.">Disponible pour une alternance Master (Sept 2026), mobile sur toute la France. Je travaille en priorité sur les projets de brand strategy, design digital et communication stratégique pour des fondateurs ambitieux.</p>
+      </div>
+      <div class="contact-cards">
+        <a href="mailto:ratombozakaniainazali@gmail.com" class="contact-card reveal-scale tilt-card">
+          <div class="contact-ic"><svg viewBox="0 0 24 24" fill="none" stroke-width="1.8"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg></div>
+          <div class="label" data-fr="Email" data-en="Email">Email</div>
+          <div class="value">ratombozakaniainazali@gmail.com</div>
+        </a>
+        <a href="https://www.linkedin.com/in/zali-ratombozakaniaina/" target="_blank" class="contact-card reveal-scale tilt-card">
+          <div class="contact-ic"><svg viewBox="0 0 24 24" fill="none" stroke-width="1.8"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg></div>
+          <div class="label" data-fr="Connecter sur LinkedIn" data-en="Connect on LinkedIn">Connecter sur LinkedIn</div>
+          <div class="value">Zali Ratombozakaniaina</div>
+        </a>
+      </div>
+      <a href="mailto:ratombozakaniainazali@gmail.com" class="btn primary btn-hero-cta reveal-scale magnetic" data-fr="Contactez-moi par email →" data-en="Contact me by email →">Contactez-moi par email →</a>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <div class="footer-logo">Zali<span>.</span></div>
+        <p data-fr="Designer stratégique et expert en produits numériques. Je crée des marques et des expériences pour les équipes ambitieuses." data-en="Strategic designer and digital product specialist. I build brands and experiences for ambitious teams.">Designer stratégique et expert en produits numériques. Je crée des marques et des expériences pour les équipes ambitieuses.</p>
+      </div>
+      <div>
+        <h5 data-fr="Navigation" data-en="Navigation">Navigation</h5>
+        <ul>
+          <li><a href="#approach" data-fr="Ma Philosophie" data-en="My Philosophy">Ma Philosophie</a></li>
+          <li><a href="#work" data-fr="Mes Projets" data-en="My Work">Mes Projets</a></li>
+          <li><a href="#about" data-fr="À Propos" data-en="About">À Propos</a></li>
+          <li><a href="#contact" data-fr="Contact" data-en="Contact">Contact</a></li>
+        </ul>
+      </div>
+      <div>
+        <h5 data-fr="Me Contacter" data-en="Contact Me">Me Contacter</h5>
+        <ul>
+          <li><a href="https://www.linkedin.com/in/zali-ratombozakaniaina/" target="_blank">LinkedIn</a></li>
+          <li><a href="mailto:ratombozakaniainazali@gmail.com">Email</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span data-fr="© 2026 Zali Ratombozakaniaina. Tous droits réservés." data-en="© 2026 Zali Ratombozakaniaina. All rights reserved.">© 2026 Zali Ratombozakaniaina. Tous droits réservés.</span>
     </div>
   </div>
+</footer>
 
-  <!-- ── MANIFESTE ── -->
-  <section class="manifeste" id="manifeste">
-    <div class="manifeste-grid">
-      <div class="manifeste-left">
-        <p class="section-label mono">01 — Manifeste</p>
-        <h2 class="section-title">
-          Design sans<br /><em>compromis.</em>
-        </h2>
-      </div>
-      <div class="manifeste-right">
-        <p class="manifeste-intro" style="color: #c9a96e;">
-          Je ne crée pas des images. Je construis des <strong>langages</strong> —
-          ceux qui parlent avant même qu'on lise, qui retiennent avant même qu'on décide.
-        </p>
-        <p>
-          Depuis Fianarantsoa, Madagascar, j'ai appris que le design est une discipline
-          du détail et de l'intention. Chaque pixel, chaque tournure de phrase, chaque
-          couleur est une décision narrative.
-        </p>
-        <p>
-          Mon objectif : intégrer le Master <strong>Communication Multimédia Web</strong>
-          à Gustave Eiffel pour affûter cette vision et co-construire des expériences
-          digitales à impact réel.
-        </p>
+<!-- FLOATING LANGUAGE & THEME TOGGLES -->
+<div class="utility-toggles">
+  <button class="util-btn" id="langToggle" aria-label="Changer de langue" title="FR / EN">FR</button>
+  <button class="util-btn" id="themeToggle" aria-label="Changer de thème" title="Mode clair / sombre">
+    <svg id="themeIconMoon" viewBox="0 0 24 24" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
+    <svg id="themeIconSun" viewBox="0 0 24 24" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" style="display:none;"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/></svg>
+  </button>
+</div>
 
-        <div class="services-grid">
-          <div class="service-card" data-hover="true">
-            <span class="service-num mono">01</span>
-            <h3>Design & Web</h3>
-            <p>Interfaces UI/UX sur-mesure, intégration fidèle, optimisation UX pour la conversion.</p>
-            <div class="service-tags"><span>Figma</span><span>HTML/CSS</span><span>WordPress</span></div>
-          </div>
-          <div class="service-card" data-hover="true">
-            <span class="service-num mono">02</span>
-            <h3>Identité & Graphisme</h3>
-            <p>Logos, chartes graphiques, supports print et visuels 3D pour des marques distinctives.</p>
-            <div class="service-tags"><span>Illustrator</span><span>Photoshop</span><span>Blender</span></div>
-          </div>
-          <div class="service-card" data-hover="true">
-            <span class="service-num mono">03</span>
-            <h3>UX Writing & Social</h3>
-            <p>Contenus éditoriaux stratégiques, copywriting SEO, gestion de communautés engagées.</p>
-            <div class="service-tags"><span>Canva</span><span>CapCut</span><span>Analytics</span></div>
-          </div>
-        </div>
-      </div>
-    </div>
-  </section>
+<script src="projects.js" defer></script>
+<script src="main.js" defer></script>
 
-  <!-- ── PROJETS ── -->
-  <section class="projets" id="projets">
-    <div class="projets-header">
-      <p class="section-label mono">02 — Portfolio sélectif</p> <br>
-      <h2 class="section-title">Projets récents</h2>
-      <div class="projets-filters" role="tablist">
-        <button class="filter-btn active" data-filter="all" role="tab">Tout</button>
-        <button class="filter-btn" data-filter="branding" role="tab">Branding</button>
-        <button class="filter-btn" data-filter="web" role="tab">Web & UI</button>
-        <button class="filter-btn" data-filter="flyer" role="tab">Flyers</button>
-        <button class="filter-btn" data-filter="3d" role="tab">3D</button>
-      </div>
-    </div>
-
-    <div class="projets-grid" id="projetsGrid">
-    <div id="particles-projets" class="section-particles" aria-hidden="true"></div>
-      <!-- Projects are injected by projects.js -->
-    </div>
-
-    <div class="projets-cta">
-      <a href="mailto:ratombozakaniainazali@gmail.com" class="btn-primary">Discutons d'un projet</a>
-    </div>
-  </section>
-
-  <!-- ── PROJECT MODAL ── -->
-  <div class="modal-overlay" id="modalOverlay" aria-hidden="true">
-    <div class="modal" role="dialog" aria-modal="true">
-      <button class="modal-close" id="modalClose" aria-label="Fermer">✕</button>
-      <div class="modal-inner" id="modalInner"></div>
-    </div>
-  </div>
-
-  <!-- ── À PROPOS ── -->
-  <section class="apropos" id="apropos">
-    <div id="particles-apropos" class="section-particles" aria-hidden="true"></div>
-    <div class="apropos-grid">
-      <div class="apropos-left">
-        <p class="section-label mono">03 — Profil</p>
-        <h2 class="section-title">Derrière<br /><em>le créatif.</em></h2>
-        <div class="apropos-photo-wrap">
-          <div class="apropos-photo-placeholder"><img src="images/zalizali.png" alt="zali photo" srcset=""></div> <br>
-          <div class="apropos-location mono">📍 Fianarantsoa, Madagascar</div>
-        </div>
-      </div>
-      <div class="apropos-right">
-        <div class="about-story">
-          <p class="about-lead">
-            Je suis Zali — designer à l'intersection de l'image, du mot et du code.
-          </p>
-          <p>
-            Formé à l'EMIT Fianarantsoa (Licence ICM, en cours : Master Communication Multimédia),
-            j'ai construit mon regard en travaillant pour des startups, des entreprises IT
-            et des clients freelance à Madagascar et au-delà.
-          </p>
-          <p>
-            Ce qui me différencie : je pense <strong>systèmes</strong>, pas seulement visuels.
-            Un logo est inutile sans une charte. Une interface est vide sans un parcours.
-            Un post est creux sans une ligne éditoriale.
-          </p>
-        </div>
-
-        <div class="timeline">
-          <div class="timeline-group">
-            <p class="timeline-cat mono">Expériences</p>
-            <div class="timeline-item">
-              <div class="tl-meta">
-                <span class="tl-date mono">Juin – Oct. 2025</span>
-                <span class="tl-tag">Spray_Info</span>
-              </div>
-              <h4>Web Designer</h4>
-              <p>UI Figma, supports de communication, identités visuelles pour les objectifs de l'entreprise.</p>
-            </div>
-            <div class="timeline-item">
-              <div class="tl-meta">
-                <span class="tl-date mono">Juin 2024 – Fév. 2025</span>
-                <span class="tl-tag">AKATA GOAVANA</span>
-              </div>
-              <h4>Social Media Manager</h4>
-              <p>Image de marque digitale, ligne éditoriale, KPIs et SEO pour une entreprise IT.</p>
-            </div>
-            <div class="timeline-item">
-              <div class="tl-meta">
-                <span class="tl-date mono">Juin – Sept. 2024</span>
-                <span class="tl-tag">Freelance</span>
-              </div>
-              <h4>Graphic Designer</h4>
-              <p>Identités visuelles, webdesigns et logos pour divers clients.</p>
-            </div>
-          </div>
-
-          <div class="timeline-group">
-            <p class="timeline-cat mono">Formation</p>
-            <div class="timeline-item">
-              <div class="tl-meta">
-                <span class="tl-date mono">2025 – en cours</span>
-                <span class="tl-tag">EMIT</span>
-              </div>
-              <h4>Master Communication Multimédia</h4>
-              <p>Management digital, production audiovisuelle, 3D, web, relations publiques.</p>
-            </div>
-            <div class="timeline-item">
-              <div class="tl-meta">
-                <span class="tl-date mono">2022 – 2025</span>
-                <span class="tl-tag">EMIT</span>
-              </div>
-              <h4>Licence ICM</h4>
-              <p>Réalisation audiovisuelle, web front-end, communication corporate et digitale.</p>
-            </div>
-          </div>
-        </div>
-
-        <div class="skills-bars">
-          <p class="section-label mono" style="margin-bottom:1.5rem">Compétences techniques</p>
-          <div class="skill-bar"><span class="skill-name">Figma</span>
-            <div class="bar">
-              <div class="bar-fill" data-w="80"></div>
-            </div><span class="skill-pct mono">80%</span>
-          </div>
-          <div class="skill-bar"><span class="skill-name">Photoshop</span>
-            <div class="bar">
-              <div class="bar-fill" data-w="80"></div>
-            </div><span class="skill-pct mono">80%</span>
-          </div>
-          <div class="skill-bar"><span class="skill-name">HTML / CSS</span>
-            <div class="bar">
-              <div class="bar-fill" data-w="80"></div>
-            </div><span class="skill-pct mono">80%</span>
-          </div>
-          <div class="skill-bar"><span class="skill-name">Illustrator</span>
-            <div class="bar">
-              <div class="bar-fill" data-w="70"></div>
-            </div><span class="skill-pct mono">70%</span>
-          </div>
-          <div class="skill-bar"><span class="skill-name">InDesign</span>
-            <div class="bar">
-              <div class="bar-fill" data-w="60"></div>
-            </div><span class="skill-pct mono">60%</span>
-          </div>
-          <div class="skill-bar"><span class="skill-name">Blender</span>
-            <div class="bar">
-              <div class="bar-fill" data-w="50"></div>
-            </div><span class="skill-pct mono">50%</span>
-          </div>
-          <div class="skill-bar"><span class="skill-name">Premiere Pro</span>
-            <div class="bar">
-              <div class="bar-fill" data-w="50"></div>
-            </div><span class="skill-pct mono">50%</span>
-          </div>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- ── CONTACT ── -->
-  <section class="contact" id="contact">
-    <div id="particles-contact" class="section-particles" aria-hidden="true"></div>
-    <div class="contact-inner">
-      <p class="section-label mono">04 — Contact</p>
-      <h2 class="contact-title">
-        Parlons<br /><em>création.</em>
-      </h2>
-      <p class="contact-sub">
-        Je suis disponible pour une alternance <strong>Master CMW · Gustave Eiffel · Sept. 2026</strong>.<br />
-        Mais aussi pour des missions freelance en design, UI/UX et content.
-      </p>
-      <div class="contact-links">
-        <a href="mailto:ratombozakaniainazali@gmail.com" class="contact-item">
-          <span class="mono">Email</span>
-          <span>ratombozakaniainazali@gmail.com</span>
-          <span class="arrow">→</span>
-        </a>
-        <a href="https://wa.me/261342105155" target="_blank" class="contact-item">
-          <span class="mono">WhatsApp</span>
-          <span>+261 34 21 051 55</span>
-          <span class="arrow">→</span>
-        </a>
-        <a href="https://www.linkedin.com/in/zali-ratombozakaniaina-4865742a6/" target="_blank" class="contact-item">
-          <span class="mono">LinkedIn</span>
-          <span>Zali Ratombozakaniaina</span>
-          <span class="arrow">→</span>
-        </a>
-      </div>
-    </div>
-  </section>
-
-  <!-- ── FOOTER ── -->
-  <footer class="footer">
-    <span class="mono">© 2026 Zali R.</span>
-    <span>Fianarantsoa · Madagascar</span>
-    <span class="mono">Il est temps de changer le jeu, ensemble.</span>
-  </footer>
-  </div>
-  <script src="particles.js"></script>
-  <script src="app.js"></script>
-  <script src="projects.js"></script>
-  <script src="main.js"></script>
 </body>
-
 </html>
